@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kauṣītaki 3.5 — Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā: “वाग् एवास्या एकम् अङ्गम् उदूऌहम् । तस्यै नाम परस्तात् प्रतिविहिता भूतमात्रा । प्राण एवास्या एकम्…” — English and Marathi translation, word-by-word analysis and commentary. Kauṣītaki Upaniṣad Study.">
+<title>Kauṣītaki 3.5 — Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Kauṣītaki Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Kauṣītaki</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</a><span>&rsaquo;</span>
+  <span class="here">Khaṇḍa 3.5</span>
+</div>
+<h1>Khaṇḍa 3.5</h1>
+<p class="meta">Adhyāya 3 &middot; तृतीयोऽध्यायः — प्रतर्दनश्चेन्द्रश्च &middot; Khaṇḍa 27 of 51</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 20 sentence(s) (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">वाग् एवास्या एकम् अङ्गम् उदूऌहम् । तस्यै नाम परस्तात् प्रतिविहिता भूतमात्रा । प्राण एवास्या एकम् अङ्गम् उदूऌहम् । तस्य गन्धः परस्तात् प्रतिविहिता भूतमात्रा । चक्षुर् एवास्या एकम् अङ्गम् उदूऌहम् । तस्य रूपं परस्तात् प्रतिविहिता भूतमात्रा । श्रोत्रम् एवास्या एकम् अङ्गम् उदूऌहम् । तस्य शब्दः परस्तात् प्रतिविहिता भूतमात्रा । जिह्वैवास्या एकम् अङ्गम् उदूऌहम् । तस्या अन्नरसः परस्तात् प्रतिविहिता भूतमात्रा । हस्तावेवास्या एकम् अङ्गम् उदूऌहम् । तयोः कर्म परस्तात् प्रतिविहिता भूतमात्रा । शरीरमेवास्या एकम् अङ्गम् उदूऌहम् । तस्य सुखदुःखे परस्तात् प्रतिविहिता भूतमात्रा । उपस्थ एवास्या एकम् अङ्गम् उदूऌहम् । तस्यानन्दो रतिः प्रजातिः परस्तात् प्रतिविहिता भूतमात्रा । पादावेवास्या एकम् अङ्गम् उदूऌहम् । तयोर् इत्याः परस्तात् प्रतिविहिता भूतमात्रा । मन एवास्या एकम् अङ्गम् उदूऌहम् । तस्य धीः कामाः परस्तात् प्रतिविहिता भूतमात्रा ॥</div>
+  <div class="verse-iast">vāg evāsyā ekam aṅgam udūḷham | tasyai nāma parastāt prativihitā bhūtamātrā | prāṇa evāsyā ekam aṅgam udūḷham | tasya gandhaḥ parastāt prativihitā bhūtamātrā | cakṣur evāsyā ekam aṅgam udūḷham | tasya rūpaṃ parastāt prativihitā bhūtamātrā | śrotram evāsyā ekam aṅgam udūḷham | tasya śabdaḥ parastāt prativihitā bhūtamātrā | jihvaivāsyā ekam aṅgam udūḷham | tasyā annarasaḥ parastāt prativihitā bhūtamātrā | hastāvevāsyā ekam aṅgam udūḷham | tayoḥ karma parastāt prativihitā bhūtamātrā | śarīramevāsyā ekam aṅgam udūḷham | tasya sukhaduḥkhe parastāt prativihitā bhūtamātrā | upastha evāsyā ekam aṅgam udūḷham | tasyānando ratiḥ prajātiḥ parastāt prativihitā bhūtamātrā | pādāvevāsyā ekam aṅgam udūḷham | tayor ityāḥ parastāt prativihitā bhūtamātrā | mana evāsyā ekam aṅgam udūḷham | tasya dhīḥ kāmāḥ parastāt prativihitā bhūtamātrā ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">वाक् एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्यै नाम परस्तात् प्रतिविहिता भूतमात्रा । प्राणः एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्य गन्धः परस्तात् प्रतिविहिता भूतमात्रा । चक्षुः एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्य रूपं परस्तात् प्रतिविहिता भूतमात्रा । श्रोत्रम् एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्य शब्दः परस्तात् प्रतिविहिता भूतमात्रा । जिह्वा एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्याः अन्नरसः परस्तात् प्रतिविहिता भूतमात्रा । हस्तौ एव अस्याः एकम् अङ्गम् उदूळ्हम् । तयोः कर्म परस्तात् प्रतिविहिता भूतमात्रा । शरीरम् एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्य सुखदुःखे परस्तात् प्रतिविहिता भूतमात्रा । उपस्थः एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्य आनन्दः रतिः प्रजातिः परस्तात् प्रतिविहिता भूतमात्रा । पादौ एव अस्याः एकम् अङ्गम् उदूळ्हम् । तयोः इत्याः परस्तात् प्रतिविहिता भूतमात्रा । मनः एव अस्याः एकम् अङ्गम् उदूळ्हम् । तस्य धीः कामाः परस्तात् प्रतिविहिता भूतमात्रा ॥</div><div class="vig-iast">vāk eva asyāḥ ekam aṅgam udūḷham | tasyai nāma parastāt prativihitā bhūtamātrā | prāṇaḥ eva asyāḥ ekam aṅgam udūḷham | tasya gandhaḥ parastāt prativihitā bhūtamātrā | cakṣuḥ eva asyāḥ ekam aṅgam udūḷham | tasya rūpaṃ parastāt prativihitā bhūtamātrā | śrotram eva asyāḥ ekam aṅgam udūḷham | tasya śabdaḥ parastāt prativihitā bhūtamātrā | jihvā eva asyāḥ ekam aṅgam udūḷham | tasyāḥ annarasaḥ parastāt prativihitā bhūtamātrā | hastau eva asyāḥ ekam aṅgam udūḷham | tayoḥ karma parastāt prativihitā bhūtamātrā | śarīram eva asyāḥ ekam aṅgam udūḷham | tasya sukhaduḥkhe parastāt prativihitā bhūtamātrā | upasthaḥ eva asyāḥ ekam aṅgam udūḷham | tasya ānandaḥ ratiḥ prajātiḥ parastāt prativihitā bhūtamātrā | pādau eva asyāḥ ekam aṅgam udūḷham | tayoḥ ityāḥ parastāt prativihitā bhūtamātrā | manaḥ eva asyāḥ ekam aṅgam udūḷham | tasya dhīḥ kāmāḥ parastāt prativihitā bhūtamātrā ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अस्याः (प्रज्ञायाः) वाक् एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्यै नाम परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः प्राणः एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्य गन्धः परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः चक्षुः एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्य रूपं परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः श्रोत्रम् एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्य शब्दः परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः जिह्वा एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्याः अन्नरसः परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः हस्तौ एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तयोः कर्म परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः शरीरम् एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्य सुखदुःखे परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः उपस्थः एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्य आनन्दः रतिः प्रजातिः परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः पादौ एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तयोः इत्याः परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) । अस्याः मनः एव एकम् अङ्गम् उदूळ्हम् (अस्ति) । तस्य धीः कामाः परस्तात् प्रतिविहिता भूतमात्रा (अस्ति) ।</div><div class="vig-iast">asyāḥ (prajñāyāḥ) vāk eva ekam aṅgam udūḷham (asti) | tasyai nāma parastāt prativihitā bhūtamātrā (asti) | asyāḥ prāṇaḥ eva ekam aṅgam udūḷham (asti) | tasya gandhaḥ parastāt prativihitā bhūtamātrā (asti) | asyāḥ cakṣuḥ eva ekam aṅgam udūḷham (asti) | tasya rūpaṃ parastāt prativihitā bhūtamātrā (asti) | asyāḥ śrotram eva ekam aṅgam udūḷham (asti) | tasya śabdaḥ parastāt prativihitā bhūtamātrā (asti) | asyāḥ jihvā eva ekam aṅgam udūḷham (asti) | tasyāḥ annarasaḥ parastāt prativihitā bhūtamātrā (asti) | asyāḥ hastau eva ekam aṅgam udūḷham (asti) | tayoḥ karma parastāt prativihitā bhūtamātrā (asti) | asyāḥ śarīram eva ekam aṅgam udūḷham (asti) | tasya sukhaduḥkhe parastāt prativihitā bhūtamātrā (asti) | asyāḥ upasthaḥ eva ekam aṅgam udūḷham (asti) | tasya ānandaḥ ratiḥ prajātiḥ parastāt prativihitā bhūtamātrā (asti) | asyāḥ pādau eva ekam aṅgam udūḷham (asti) | tayoḥ ityāḥ parastāt prativihitā bhūtamātrā (asti) | asyāḥ manaḥ eva ekam aṅgam udūḷham (asti) | tasya dhīḥ kāmāḥ parastāt prativihitā bhūtamātrā (asti) |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Speech is one portion taken out of prajñā (self-conscious knowledge), the word is its object, placed outside. The nose is one portion taken out of it, the odour is its object, placed outside. The eye is one portion taken out of it, the form is its object, placed outside. The ear is one portion taken out of it, the sound is its object, placed outside. The tongue is one portion taken out of it, the taste of food is its object, placed outside. The two hands are one portion taken out of it, their action is their object, placed outside. The body is one portion taken out of it, its pleasure and pain are its object, placed outside. The organ is one portion taken out of it, happiness, joy, and offspring are its object, placed outside. The two feet are one portion taken out of it, movements are their object, placed outside. Mind is one portion taken out of it, thoughts and desires are its object, placed outside.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वाणी हा प्रज्ञेतून (स्वचेतन ज्ञानातून) काढून घेतलेला एक भाग आहे, शब्द हा तिचा विषय, बाहेर ठेवलेला. नाक हा तिच्यातून काढून घेतलेला एक भाग आहे, गंध हा त्याचा विषय, बाहेर ठेवलेला. डोळा हा तिच्यातून काढून घेतलेला एक भाग आहे, रूप हा त्याचा विषय, बाहेर ठेवलेला. कान हा तिच्यातून काढून घेतलेला एक भाग आहे, शब्द हा त्याचा विषय, बाहेर ठेवलेला. जीभ हा तिच्यातून काढून घेतलेला एक भाग आहे, अन्नाचा रस हा तिचा विषय, बाहेर ठेवलेला. दोन्ही हात हा तिच्यातून काढून घेतलेला एक भाग आहे, कर्म हा त्यांचा विषय, बाहेर ठेवलेला. शरीर हा तिच्यातून काढून घेतलेला एक भाग आहे, त्याचे सुख व दुःख हा त्याचा विषय, बाहेर ठेवलेला. उपस्थ हा तिच्यातून काढून घेतलेला एक भाग आहे, आनन्द, रती व प्रजा हा त्याचा विषय, बाहेर ठेवलेला. दोन्ही पाय हा तिच्यातून काढून घेतलेला एक भाग आहे, गती हा त्यांचा विषय, बाहेर ठेवलेला. मन हा तिच्यातून काढून घेतलेला एक भाग आहे, विचार व कामना हा त्याचा विषय, बाहेर ठेवलेला.</p></div></div>
+</div>
+
+<h2>शङ्करानन्ददीपिका &middot; Śaṅkarānanda's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>एकं भावं प्रतिज्ञाय प्रथमतः प्रज्ञाया विभागमाह — तत्र वागेव वागिन्द्रियमेव प्रसिद्धं न त्वन्यत् अस्याः प्रज्ञायाः एकमङ्गम् एकं भागं गौरिवैकं स्तनम् उदूढम् अदूढमिति साधनं कृतवतीत्यर्थः । तस्यै तस्या दुग्धैकभागप्रज्ञाया वाचो नाम वक्तव्यं शब्दगतं परस्तात् विषयत्वेन परस्मिन् बहिरंशे प्रतिविहिता निर्मिता भूतमात्रा तद्भागः मीयत इति मात्रा तस्याः विषयत्वेन प्रतिविहिता तन्मात्रा नामेत्यर्थः । यथा वाक् प्रज्ञाया एकमङ्गमुदूढं यथा च तस्याः परस्तात्प्रतिविहिता भूतमात्रा एवं प्राणचक्षुःश्रोत्ररसनहस्तशरीरोपस्थपादबुद्धिस्थसंविदः एकैकमङ्गमुदूढन् तासां यथाक्रमं परस्तात्प्रतिविहिताः तन्मात्राः गन्धरूपशब्दान्नरसकर्मसुखदुःखानन्दरतिप्रजातीत्याविज्ञातव्यकामा इति पर्यायनवकेनाह — प्राण एवास्या एकमङ्गमुदूढं तस्य गन्धः परस्तात्प्रतिविहिता भूतमात्रा चक्षुरेवास्या एकमङ्गमुदूढं तस्य रूपं परस्तात्प्रतिविहिता भूतमात्रा श्रोत्रमेवास्या एकमङ्गमुदूढं तस्य शब्दः परस्तात्प्रतिविहिता भूतमात्रा जिह्वैवास्या एकमङ्गमुदूढं तस्या अन्नरसः परस्तात्प्रतिविहिता भूतमात्रा हस्तावेवास्या एकमङ्गमुदूढं तयोः कर्म परस्तात्प्रतिविहिता भूतमात्रा शरीरमेवास्या एकमङ्गमुदूढं तस्य सुखदुःखे परस्तात्प्रतिविहिता भूतमात्रा उपस्थ एवास्या एकमङ्गमुदूढं तस्यानन्दो रतिः प्रजातिः परस्तात्प्रतिविहिता भूतमात्रा पादावेवास्या एकमङ्गमुदूढं तयोरित्याः परस्तात्प्रतिविहिता भूतमात्रा प्रज्ञैवास्या एकमङ्गमुदूढं तस्यै धियो विज्ञातव्यं कामाः परस्तात्प्रतिविहिता भूतमात्रा । वाक्पर्यायवत् प्राणादिपर्याया नवापि व्याख्येयाः ॥ ५ ॥</p><p>* उदूढमिति प्रायशः उदूहमिति च क्वचित् । उद्रढमिति उदरहमिति च । अदरहमिति टी. । * प्रज्ञैवास्या एकमङ्गमुदूढं तस्यै धियो विज्ञातव्यं कामाः परस्तात्प्रतिविहिता भूतमात्रापीति टी. ।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Having promised the state of oneness, he first states the division of prajñā: &quot;Among these, speech alone&quot; — the organ of speech alone (vāg eva — the well-known one, and nothing else) — &quot;one part of this prajñā&quot; (ekam aṅgam — one portion) &quot;has drawn out&quot; (udūḍham) — like a cow, one teat; the sense is that it has made it a means, [in the form] adūḍham. &quot;For it&quot; (tasyai — for that speech, for that prajñā of which one part has been drawn out as by milking) &quot;the name&quot; — the name, a word to be uttered — is &quot;the element-portion placed outside&quot;: outside (parastāt — in the outer part), as an object, a bhūtamātrā has been set in place (prativihitā — fashioned); a portion (mātrā) is that by which [a thing] is measured; set in place for it as its object, its portion (tanmātrā) is the name — that is the sense. As speech drew out one part of prajñā, and as the element-portion set in place outside was for it [the name], so prāṇa, sight, hearing, the tongue, the hands, the body, the organ of generation, the feet, and the awareness abiding in the buddhi drew out one part each; and the portions set in place outside for them, in due order, are smell, form, sound, the flavour of food, action, pleasure and pain, bliss, delight, progeny, goings, the knowable and desires — this he states in nine alternations: &quot;Prāṇa alone has drawn out one part of her; for it, smell is the element-portion placed outside. Sight alone has drawn out one part of her; for it, form is the element-portion placed outside. Hearing alone has drawn out one part of her; for it, sound is the element-portion placed outside. The tongue alone has drawn out one part of her; for it, the flavour of food is the element-portion placed outside. The two hands alone have drawn out one part of her; for them, action is the element-portion placed outside. The body alone has drawn out one part of her; for it, pleasure and pain are the element-portion placed outside. The organ of generation alone has drawn out one part of her; for it, bliss, delight and progeny are the element-portion placed outside. The two feet alone have drawn out one part of her; for them, goings (ityāḥ) are the element-portion placed outside. Prajñā alone has drawn out one part of her; for her, thoughts, the knowable and desires are the element-portion placed outside.&quot; Like the alternation of speech, the nine alternations beginning with prāṇa are also to be explained. || 5 ||</p><p>* &quot;udūḍham&quot; — so mostly; &quot;udūham&quot; also in some places; also &quot;udraḍham&quot; and &quot;udraham&quot;; &quot;adraham&quot; — so Ṭī. * &quot;prajñaivāsyā ekam aṅgam udūḍhaṃ tasyai dhiyo vijñātavyaṃ kāmāḥ parastāt prativihitā bhūtamātrāpi&quot; — so Ṭī.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऐक्याची अवस्था सांगण्याचे वचन देऊन, तो प्रथम प्रज्ञेचा विभाग सांगतो: ‘यांमध्ये, वाणीच’ — केवळ वागिन्द्रियच (वाग् एव — प्रसिद्ध तेच, अन्य काही नव्हे) — ‘या प्रज्ञेचा एक भाग’ (एकम् अङ्गम् — एक अंश) ‘काढून घेतला आहे’ (उदूढम्) — गायीसारखा, एक स्तन; अर्थ असा की त्याने ते साधन केले आहे, [अदूढम् या रूपात]. ‘तिच्यासाठी’ (तस्यै — त्या वाणीसाठी, जिचा एक भाग दोहनाप्रमाणे काढून घेतला आहे त्या प्रज्ञेसाठी) ‘नाम’ — नाम, उच्चारायचा शब्द — हा ‘बाहेर ठेवलेला भूतभाग’ आहे: बाहेर (परस्तात् — बाह्य भागात), विषय म्हणून, भूतमात्रा ठेवली आहे (प्रतिविहिता — घडवली आहे); मात्रा म्हणजे ज्याने (गोष्ट) मोजली जाते ते; तिच्यासाठी तिचा विषय म्हणून ठेवलेला, तिचा भाग (तन्मात्रा) म्हणजे नाम — असा अर्थ. जसे वाणीने प्रज्ञेचा एक भाग काढून घेतला, आणि बाहेर ठेवलेला भूतभाग तिच्यासाठी [नाम] होता, तसे प्राण, दृष्टी, श्रवण, जीभ, हात, शरीर, उपस्थ, पाय आणि बुद्धीत राहणारी जाणीव यांनी प्रत्येकी एक भाग काढून घेतला; आणि त्यांच्यासाठी क्रमाने बाहेर ठेवलेले भाग म्हणजे गंध, रूप, शब्द, अन्नाचा रस, कर्म, सुख व दुःख, आनन्द, रती, प्रजा, गती, ज्ञेय व कामना — हे तो नऊ पर्यायांनी सांगतो: ‘प्राणानेच तिचा एक भाग काढून घेतला आहे; त्याच्यासाठी गंध हा बाहेर ठेवलेला भूतभाग आहे. दृष्टीनेच तिचा एक भाग काढून घेतला आहे; तिच्यासाठी रूप हा बाहेर ठेवलेला भूतभाग आहे. श्रवणानेच तिचा एक भाग काढून घेतला आहे; त्याच्यासाठी शब्द हा बाहेर ठेवलेला भूतभाग आहे. जिभेनेच तिचा एक भाग काढून घेतला आहे; तिच्यासाठी अन्नाचा रस हा बाहेर ठेवलेला भूतभाग आहे. दोन्ही हातांनीच तिचा एक भाग काढून घेतला आहे; त्यांच्यासाठी कर्म हा बाहेर ठेवलेला भूतभाग आहे. शरीरानेच तिचा एक भाग काढून घेतला आहे; त्याच्यासाठी सुख व दुःख हा बाहेर ठेवलेला भूतभाग आहे. उपस्थानेच तिचा एक भाग काढून घेतला आहे; त्याच्यासाठी आनन्द, रती व प्रजा हा बाहेर ठेवलेला भूतभाग आहे. दोन्ही पायांनीच तिचा एक भाग काढून घेतला आहे; त्यांच्यासाठी गती (इत्याः) हा बाहेर ठेवलेला भूतभाग आहे. प्रज्ञेनेच तिचा एक भाग काढून घेतला आहे; तिच्यासाठी विचार, ज्ञेय व कामना हा बाहेर ठेवलेला भूतभाग आहे.’ वाणीच्या पर्यायाप्रमाणे प्राणापासून सुरू होणारे नऊ पर्यायही विशद करावेत. ॥ ५ ॥</p><p>* “udūḍham” — बहुतेक असाच पाठ; काही ठिकाणी “udūham” देखील; तसेच “udraḍham” व “udraham”; “adraham” — असा टीकेचा पाठ. * “prajñaivāsyā ekam aṅgam udūḍhaṃ tasyai dhiyo vijñātavyaṃ kāmāḥ parastāt prativihitā bhūtamātrāpi” — असा टीकेचा पाठ.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाक्</span>
+    <span class="word-iast">vāk</span>
+  </div>
+  <div><span class="word-grammar">nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: वाग्</div>
+  <p class="word-meaning lang-en">speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्याः</span>
+    <span class="word-iast">asyāḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: अस्या</div>
+  <p class="word-meaning lang-en">of it — of prajñā, consciousness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचा — प्रज्ञेचा, चेतनेचा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकम्</span>
+    <span class="word-iast">ekam</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: एकम्</div>
+  <p class="word-meaning lang-en">one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्गम्</span>
+    <span class="word-iast">aṅgam</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: अङ्गम्</div>
+  <p class="word-meaning lang-en">a part, a portion, a limb</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाग, अंश, अवयव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उदूळ्हम्</span>
+    <span class="word-iast">udūḷham</span>
+  </div>
+  <div><span class="word-grammar">past passive participle (ud-√vah), nominative singular neuter — spelled with ḷ in this text</span></div>
+  <div class="word-form">In this khaṇḍa: उदूळ्हं</div>
+  <p class="word-meaning lang-en">drawn out, milked out (Dīpikā: as one udder of a cow is milked; its own text reads उदूढम्, udūḍham)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काढून घेतलेला, दोहून काढलेला (दीपिका: गायीचा एक स्तन दोहल्याप्रमाणे; तिच्या स्वतःच्या ग्रंथात उदूढम् असा पाठ आहे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्यै</span>
+    <span class="word-iast">tasyai</span>
+  </div>
+  <div><span class="word-grammar">pronoun, dative/genitive singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: तस्यै</div>
+  <p class="word-meaning lang-en">of it, for it — of speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचा, तिच्यासाठी — वाणीचा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाम</span>
+    <span class="word-iast">nāma</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: नाम</div>
+  <p class="word-meaning lang-en">the name, the word — the object of speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाम, शब्द — वाणीचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परस्तात्</span>
+    <span class="word-iast">parastāt</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this khaṇḍa: परस्ताद्</div>
+  <p class="word-meaning lang-en">outside, beyond, on the outer side</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाहेर, पलीकडे, बाह्य बाजूला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतिविहिता</span>
+    <span class="word-iast">prativihitā</span>
+  </div>
+  <div><span class="word-grammar">past passive participle (prati-vi-√dhā), nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: प्रतिविहिता</div>
+  <p class="word-meaning lang-en">placed, set apart, assigned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ठेवलेली, वेगळी केलेली, नेमलेली</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूतमात्रा</span>
+    <span class="word-iast">bhūtamātrā</span>
+  </div>
+  <div><span class="word-grammar">nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: भूतमात्रा</div>
+  <p class="word-meaning lang-en">the element-measure (Dīpikā: the portion by which the faculty is measured — its object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतमात्रा (दीपिका: ज्याने इन्द्रिय मोजले जाते तो भाग — त्याचा विषय)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणः</span>
+    <span class="word-iast">prāṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्राण</div>
+  <p class="word-meaning lang-en">the nose, the organ of smell — so this text names it (Wikisource reads घ्राणम्, ghrāṇam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाक, घ्राणेन्द्रिय — हा ग्रंथ त्याला असे म्हणतो (विकिस्रोताचा पाठ घ्राणम् आहे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गन्धः</span>
+    <span class="word-iast">gandhaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: गन्धः</div>
+  <p class="word-meaning lang-en">odour — its object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंध — त्याचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्षुः</span>
+    <span class="word-iast">cakṣuḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: चक्षुर्</div>
+  <p class="word-meaning lang-en">the eye</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रूपम्</span>
+    <span class="word-iast">rūpam</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: रूपं</div>
+  <p class="word-meaning lang-en">form — its object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रूप — त्याचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रोत्रम्</span>
+    <span class="word-iast">śrotram</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: श्रोत्रं</div>
+  <p class="word-meaning lang-en">the ear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कान</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शब्दः</span>
+    <span class="word-iast">śabdaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: शब्दः</div>
+  <p class="word-meaning lang-en">sound — its object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शब्द — त्याचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जिह्वा</span>
+    <span class="word-iast">jihvā</span>
+  </div>
+  <div><span class="word-grammar">nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: जिह्वा</div>
+  <p class="word-meaning lang-en">the tongue</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीभ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्याः</span>
+    <span class="word-iast">tasyāḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: तस्या</div>
+  <p class="word-meaning lang-en">of it — of the tongue</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचा — जिभेचा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नरसः</span>
+    <span class="word-iast">annarasaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: अन्नरसः</div>
+  <p class="word-meaning lang-en">the taste of food — its object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाचा रस — तिचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हस्तौ</span>
+    <span class="word-iast">hastau</span>
+  </div>
+  <div><span class="word-grammar">nominative dual masculine</span></div>
+  <div class="word-form">In this khaṇḍa: हस्तौ</div>
+  <p class="word-meaning lang-en">the two hands</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही हात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तयोः</span>
+    <span class="word-iast">tayoḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive dual</span></div>
+  <div class="word-form">In this khaṇḍa: तयोः</div>
+  <p class="word-meaning lang-en">of the two (hands; below, of the two feet)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या दोघांचा (हातांचा; खाली, दोन्ही पायांचा)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्म</span>
+    <span class="word-iast">karma</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: कर्म</div>
+  <p class="word-meaning lang-en">action, work — their object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म, कार्य — त्यांचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीरम्</span>
+    <span class="word-iast">śarīram</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: शरीरं</div>
+  <p class="word-meaning lang-en">the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्य</span>
+    <span class="word-iast">tasya</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive singular</span></div>
+  <div class="word-form">In this khaṇḍa: तस्य</div>
+  <p class="word-meaning lang-en">of it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखदुःखे</span>
+    <span class="word-iast">sukhaduḥkhe</span>
+  </div>
+  <div><span class="word-grammar">nominative dual neuter</span></div>
+  <div class="word-form">In this khaṇḍa: सुखदुःखे</div>
+  <p class="word-meaning lang-en">pleasure and pain — its object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख व दुःख — त्याचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपस्थः</span>
+    <span class="word-iast">upasthaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: उपस्थ</div>
+  <p class="word-meaning lang-en">the generative organ</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपस्थ, जननेन्द्रिय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आनन्दः</span>
+    <span class="word-iast">ānandaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: आनन्दो</div>
+  <p class="word-meaning lang-en">bliss, happiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आनन्द, सुख</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रतिः</span>
+    <span class="word-iast">ratiḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: रतिः</div>
+  <p class="word-meaning lang-en">joy, delight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रती, हर्ष</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रजातिः</span>
+    <span class="word-iast">prajātiḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: प्रजातिः</div>
+  <p class="word-meaning lang-en">offspring, procreation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजा, संतती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पादौ</span>
+    <span class="word-iast">pādau</span>
+  </div>
+  <div><span class="word-grammar">nominative dual masculine</span></div>
+  <div class="word-form">In this khaṇḍa: पादौ</div>
+  <p class="word-meaning lang-en">the two feet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही पाय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इत्याः</span>
+    <span class="word-iast">ityāḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative plural feminine</span></div>
+  <div class="word-form">In this khaṇḍa: इत्याः</div>
+  <p class="word-meaning lang-en">movements, goings — their object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गती, चलन — त्यांचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: मन</div>
+  <p class="word-meaning lang-en">the mind — so this text reads; the Dīpikā&#x27;s recension reads प्रज्ञा, prajñā, here</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन — या ग्रंथाचा पाठ असा आहे; दीपिकेच्या पाठांतरात येथे प्रज्ञा असा पाठ आहे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धीः</span>
+    <span class="word-iast">dhīḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: धीः</div>
+  <p class="word-meaning lang-en">thought</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार, धी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कामाः</span>
+    <span class="word-iast">kāmāḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative plural masculine</span></div>
+  <div class="word-form">In this khaṇḍa: कामाः</div>
+  <p class="word-meaning lang-en">desires — its object</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना — त्याचा विषय</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Now the promised explanation begins, from the side of prajñā: consciousness is pictured as a cow, and each faculty is one part of her &#x27;drawn out&#x27; — milked out, as the Dīpikā says, like a single udder. Speech is one such portion, and its object, the name, is the corresponding &#x27;element-measure&#x27; (bhūtamātrā) placed outside; the nose (called prāṇa here) and odour, the eye and form, the ear and sound, the tongue and the taste of food, the two hands and action, the body and pleasure-and-pain, the generative organ and bliss, joy and offspring, the two feet and movement, and the mind (so this text reads; the Dīpikā&#x27;s recension reads prajñā itself) and thoughts and desires — ten portions in all, each faculty a partial outlet of the one consciousness, each object the measure by which that portion is known.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता वचन दिलेले विवेचन प्रज्ञेच्या बाजूने सुरू होते: चेतनेचे गायीचे रूपक केले आहे, आणि प्रत्येक इन्द्रिय हा तिचा ‘काढून घेतलेला’ एक भाग आहे — दीपिका म्हणते त्याप्रमाणे, एकाच स्तनासारखा दोहून काढलेला. वाणी हा असाच एक भाग, आणि तिचा विषय, नाम, ही बाहेर ठेवलेली तदनुरूप ‘भूतमात्रा’; नाक (येथे प्राण म्हटलेले) व गंध, डोळा व रूप, कान व शब्द, जीभ व अन्नाचा रस, दोन्ही हात व कर्म, शरीर व सुख-दुःख, उपस्थ व आनन्द, रती व प्रजा, दोन्ही पाय व गती, आणि मन (या ग्रंथाचा पाठ असा आहे; दीपिकेच्या पाठांतरात प्रज्ञाच आहे) व विचार व कामना — एकूण दहा भाग, प्रत्येक इन्द्रिय एकाच चेतनेचा आंशिक निर्गममार्ग, प्रत्येक विषय ते माप ज्याने तो भाग कळतो.</p></div>
+
+
+
+
+<div class="pagenav"><a href="verse-26.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Khaṇḍa 3.4</div></a><a class="next" href="verse-28.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Khaṇḍa 3.6</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kauṣītaki Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कौषीतकि उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaushitaki-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

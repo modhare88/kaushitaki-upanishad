@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā — Kauṣītaki Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Kauṣītaki Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kauṣītaki</span><span class="bl-mr lang-mr">कौषीतकि</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</span><span class="bl-mr lang-mr">अध्याय 3 — प्रतर्दन आणि इंद्र: प्रज्ञारूप प्राण</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</span><span class="bl-mr lang-mr">अध्याय 3 — प्रतर्दन आणि इंद्र: प्रज्ञारूप प्राण</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः — प्रतर्दनश्चेन्द्रश्च</div>
+<p class="meta">Pratardana wins a boon from Indra and asks him to choose the most beneficial thing for man; Indra&#x27;s answer is himself — &#x27;I am prāṇa, the conscious Self&#x27; — and the analysis of the faculties, their objects and their knower follows · Khaṇḍas 3.1–3.9 &middot; 9 khaṇḍas</p>
+<div class="lang-en"><div class="trans-label">English</div><p>Pratardana, son of Divodāsa, king of Kāśi, came by fighting and by manly strength to the beloved abode of Indra, and Indra offered him a boon. Pratardana asked Indra to choose for him what Indra himself judged most beneficial for a man; and Indra, who does not swerve from the truth, answered by pointing to himself: &#x27;Know me only. I slew Tvaṣṭṛ&#x27;s son; I delivered the Aruṇmukha ascetics to the wolves; I broke my covenant and slew the Prahlādīyas, the Paulomas and the Kālakañjas — and not a hair of my head was touched. He who knows me thus is not stained by any deed, not by theft, not by the killing of a foetus, not by matricide or patricide&#x27; (3.1).</p><p>Then the teaching is stated: &#x27;I am prāṇa. Meditate on me as the conscious Self (prajñātman), as life, as immortality. Life is prāṇa, prāṇa is life; as long as prāṇa dwells in this body, so long is there life&#x27; (3.2). The proof is by subtraction. A man lives without speech — we see the dumb; without sight — we see the blind; without hearing, without mind, without arms, without legs; each faculty can be missing and the man lives. It is when prāṇa makes to leave that the whole company is pulled up at once (3.3). And in the one who is absorbed in prāṇa the faculties give up their objects into him: by speech he obtains all names, by breath all odours, by the eye all forms (3.4).</p><p>The last khaṇḍas analyse the knowing self. Prajñā, consciousness, has ten portions &#x27;taken out&#x27; of it — speech, breath, eye, ear, tongue, body, the organ of generation, hands, feet, and prajñā itself — each with its object-element (bhūtamātrā) placed outside it: word, odour, form, sound, taste, deed, pleasure and pain, and thought (3.5). Mounted on prajñā as on a chariot, each faculty reaches its object (3.6); and without prajñā nothing is known at all — &#x27;My mind was elsewhere, I did not perceive it,&#x27; a man says (3.7). So the instruction turns from the instruments to the agent: &#x27;Let no man seek to know speech; let him know the speaker. Let no man seek to know the odour; let him know the smeller&#x27; (3.8). The adhyāya closes with the wheel: as the spokes of a chariot-wheel are set in the hub and the rim is set in the spokes, so the object-elements are set in the elements of consciousness, and those in prāṇa — &#x27;and that prāṇa is indeed the conscious Self, blissful, ageless, immortal&#x27; (3.9).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दिवोदासाचा पुत्र, काशीचा राजा प्रतर्दन, लढून व पौरुषाने इंद्राच्या प्रिय धामाला पोहोचला, आणि इंद्राने त्याला वर देऊ केला. प्रतर्दनाने इंद्राला स्वतः मनुष्यासाठी सर्वांत हितकारक मानतो तीच गोष्ट त्याच्यासाठी निवडायला सांगितली; आणि सत्यापासून न ढळणाऱ्या इंद्राने स्वतःकडे बोट दाखवून उत्तर दिले: &#x27;मलाच जाण. मी त्वष्ट्याच्या पुत्राला मारले; मी अरुण्मुख संन्याशांना लांडग्यांकडे दिले; मी माझा करार मोडून प्राह्लादीय, पौलोम व कालकंज यांना मारले — आणि माझ्या मस्तकाचा एक केसही वाकडा झाला नाही. जो मला असे जाणतो तो कोणत्याही कर्माने लिप्त होत नाही, चोरीने नाही, भ्रूणहत्येने नाही, मातृवधाने वा पितृवधाने नाही&#x27; (3.1).</p><p>मग शिक्षण सांगितले जाते: &#x27;मी प्राण आहे. माझी प्रज्ञात्मा म्हणून, आयुष्य म्हणून, अमृत म्हणून उपासना कर. आयुष्य म्हणजे प्राण, प्राण म्हणजे आयुष्य; जोपर्यंत प्राण या शरीरात राहतो, तोपर्यंत आयुष्य असते&#x27; (3.2). पुरावा वजाबाकीने दिला जातो. मनुष्य वाणीविना जगतो — आपण मुके पाहतो; दृष्टीविना — आपण आंधळे पाहतो; श्रवणाविना, मनाविना, हातांविना, पायांविना; प्रत्येक इंद्रिय नसले तरी मनुष्य जगतो. प्राण जाऊ लागतो तेव्हाच संपूर्ण समुदाय एकदम उपटला जातो (3.3). आणि जो प्राणात लीन झालेला असतो त्याच्यात इंद्रिये आपले विषय त्याच्यात समर्पित करतात: वाणीने तो सर्व नावे मिळवतो, श्वासाने सर्व गंध, नेत्राने सर्व रूपे (3.4).</p><p>शेवटचे खंड ज्ञात्या आत्म्याचे विश्लेषण करतात. प्रज्ञेचे, जाणिवेचे, दहा भाग &#x27;बाहेर काढलेले&#x27; आहेत — वाणी, प्राण, नेत्र, कान, जीभ, शरीर, जननेंद्रिय, हात, पाय, आणि स्वतः प्रज्ञा — प्रत्येकाचा विषय-घटक (भूतमात्रा) त्याच्या बाहेर ठेवलेला: शब्द, गंध, रूप, ध्वनी, रस, कर्म, सुखदुःख, आणि विचार (3.5). रथावर आरूढ झाल्याप्रमाणे प्रज्ञेवर आरूढ होऊन प्रत्येक इंद्रिय आपल्या विषयापर्यंत पोहोचते (3.6); आणि प्रज्ञेशिवाय काहीच जाणले जात नाही — &#x27;माझे मन दुसरीकडे होते, मला ते जाणवले नाही,&#x27; असे मनुष्य म्हणतो (3.7). म्हणून उपदेश साधनांकडून कर्त्याकडे वळतो: &#x27;वाणी जाणण्याचा प्रयत्न करू नये; वक्त्याला जाणावे. गंध जाणण्याचा प्रयत्न करू नये; घ्रात्याला जाणावे&#x27; (3.8). अध्याय चक्राने संपतो: जसे रथाच्या चाकाचे अरे नाभीत बसवलेले असतात आणि नेमी अऱ्यांत बसवलेली असते, तसे विषय-घटक जाणिवेच्या घटकांत बसवलेले आहेत, आणि ते प्राणात — &#x27;आणि तो प्राण खरोखर प्रज्ञात्मा आहे, आनंदमय, अजर, अमर&#x27; (3.9).</p></div>
+<ul class="themes lang-en"><li>Pratardana&#x27;s boon: Indra chooses for him, and Indra&#x27;s deeds do not touch him (3.1)</li><li>&#x27;I am prāṇa, the conscious Self&#x27;: meditate on me as life and immortality (3.2)</li><li>The proof by subtraction: a man lives without each faculty, not without prāṇa (3.3–3.4)</li><li>The ten portions of prajñā and their ten object-elements (3.5–3.6)</li><li>Without prajñā nothing is perceived: &#x27;my mind was elsewhere&#x27; (3.7)</li><li>Know the speaker, not speech; the wheel of spokes, hub and rim (3.8–3.9)</li></ul><ul class="themes lang-mr"><li>प्रतर्दनाचा वर: इंद्र त्याच्यासाठी निवडतो, आणि इंद्राची कर्मे त्याला स्पर्शत नाहीत (3.1)</li><li>&#x27;मी प्राण आहे, प्रज्ञात्मा&#x27;: माझी आयुष्य व अमृत म्हणून उपासना कर (3.2)</li><li>वजाबाकीने पुरावा: मनुष्य प्रत्येक इंद्रियाविना जगतो, प्राणाविना नाही (3.3–3.4)</li><li>प्रज्ञेचे दहा भाग आणि त्यांचे दहा विषय-घटक (3.5–3.6)</li><li>प्रज्ञेशिवाय काहीच जाणवत नाही: &#x27;माझे मन दुसरीकडे होते&#x27; (3.7)</li><li>वक्त्याला जाण, वाणीला नव्हे; अरे, नाभी व नेमी यांचे चक्र (3.8–3.9)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="31"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">khaṇḍa</span><span class="bl-mr lang-mr">खण्ड</span> <input name="k" type="number" min="1" max="31" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2>Khaṇḍas</h2>
+
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.1</span><span class="bl-mr lang-mr">खण्ड 3.1</span></span>
+  <span><span class="deva verse-first">प्रतर्दनो ह वै दैवोदासिर् इन्द्रस्य प्रियं धामोपजगाम युद्धेन च पौरुषेण च । तं इन्द्र उवाच प्रतर्दनं वरं वृणीष्वेति । स होवाच प्रतर्दनः - त्वम् एव मे वृणीष्व यं त्वं मनुष्याय हिततमं मन्यस इति । तं इन्द्र उवाच - न वै वरो ऽवरस्मै वृणीते । त्वम् एव वृणीष्वेति । अवरो वै किल मेति होवाच प्रतर्दनः । अथो खल्विन्द्रः सत्याद् एव नेयाय । सत्यं हीन्द्रः । तं हेन्द्र उवाच - माम् एव विजानीहि । एतद् एवाहं मनुष्याय हिततमं मन्ये यो मां विजानीयात् । त्रिशीर्षाणं त्वाष्ट्रम् अहनम् । अरुर्मुखान् यतीन् सालावृकेभ्यः प्रायच्छ्हम् । बह्वीः संधा अत्रिक्रम्य दिवि प्रह्लादीयान् अतृणहम् अन्तरिक्षे, पौलोमान् पृथिव्यां कालखञ्जा । तस्य मे तत्र न लोमचनामीयत । स यो मां वेद न ह वै तस्य केन च कर्मणा लोको मीयते । न स्तेयेन न भ्रूणहत्यया न मातृवधेन न पितृवधेन । नाद्य पापं चक्रुषो मुखान् नीलं व्येतीति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.2</span><span class="bl-mr lang-mr">खण्ड 3.2</span></span>
+  <span><span class="deva verse-first">स होवाच प्राणो ऽस्मि प्रज्ञात्मा । तं माम् आयुर् अमृतम् इत्युपास्व । आयुः प्राणः । प्राणो वा आयुः । यावद् ध्यस्मिन् शरीरे प्राणो भवति यावद् आयुः । प्राणेन ह्येवास्मिंल् लोके ऽमृतत्वम् आप्नोति । प्रज्ञया सत्यं संकल्पं । स यो माम् आयुर् अमृतम् इत्युपास्ते । सर्वम् आयुर् अस्मिल् लोक एति । आप्नोत्यमृतत्वम् अक्षितिं स्वर्गे लोके । तद् धैक आहुर् एकभूयं वै प्राणा गच्छन्तीति । न हि कश्चन शक्नुयात् सकृद् वाचा नाम प्रज्ञापयितुं चक्षुषा रूपं श्रोत्रेण शब्दं मनसा ध्यातुम् । एकभूयं वै प्राणा भूत्वैवैकैकम् एतानि सर्वाणि प्रज्ञापयन्तीति । वाचं वदन्तीं सर्वे प्राणा अनुवदन्ति । चक्षुः पश्यत् सर्वे प्राणा अनुपश्यन्ति । श्रोत्रं शृण्वत् सर्वे प्राणा अनुशृण्वन्ति । मनो ध्यायत् सर्वे प्राणा अनुध्यायन्ति । प्राणं प्राणन्तं सर्वे प्राणा अनुप्राणन्ति । एवम् उ हैतद् इति हेन्द्र उवाच । अस्ति त्वेव प्राणानां निःश्रेयसम् इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.3</span><span class="bl-mr lang-mr">खण्ड 3.3</span></span>
+  <span><span class="deva verse-first">जीवति वागपेतः । मूकान् हि पश्यामः । जीवति चक्षुरपेतः । अन्धान् हि पश्यामः । जीवति श्रोत्रापेतः । बधिरान् हि पश्यामः । जीवति मनोऽपेतः । बालान् हि पश्यामः । जीवति बाहुच्छिन्नः । जीवत्यूरुच्छिन्नः । इत्येवं हि पश्याम इति । अथ खलु प्राण एव प्रज्ञात्मेदं शरीरं परिगृह्योत्थापयति । तस्माद् एतद् एवोक्थम् उपासीतेति । सैषा प्राणे सर्वाप्तिः । यो वै प्राणः सा प्रज्ञा । या वा प्रज्ञा स प्राणः । तस्यैषैव दृष्टिः । एतद् विज्ञानम् । यत्रैतत् पुरुषः सुप्तः स्वप्नं न कंचन पश्यति । अथास्मिन् प्राण एवैकधा भवति । तद् एनं वाक् सर्वैर् नामभिः सहाप्येति । चक्षुः सर्वै रूपैः सहाप्येति । श्रोत्रं सर्वैः शब्दैः सहाप्येति । मनः सर्वैर् ध्यानैः सहाप्येति । स यदा प्रतिबुध्यते । यथाग्नेर् ज्वलतः सर्वा दिशो विस्फुलिङ्गा विप्रतिष्ठेरन् एवम् एवैतस्माद् आत्मनः प्राणा यथायतनं विप्रतिष्ठन्ते । प्राणेभ्यो देवाः । देवेभ्यो लोकाः । स एष प्राण एव प्रज्ञात्मेदं शरीरं परिगृह्योत्थापयति । तस्माद् एतद् एवोक्थम् उपासीतेति । सैषा प्राणे सर्वाप्तिः । यो वै प्राणः सा प्रज्ञा । या वा प्रज्ञा स प्राणः । तस्यैषैव सिद्धिः । एतद् विज्ञानम् । यत्रैतत् पुरुष आर्तो मरिष्यन्न् आबल्यम् एत्य संमोहम् एति । तम् आहुः - उदक्रमीच् चित्तम् । न शृणोति । न पश्यति । न वाचा वदति । न ध्यायति । अथास्मिन् प्राण एकैकधा भवति । तद् एनं वाक् सर्वैर् नामभिः सहाप्येति । चक्षुः सर्वै रूपैः सहाप्येति । श्रोत्रं सर्वैः शब्दैः सहाप्येति । मनः सर्वैर् ध्यातैः सहाप्येति । स यदास्माच् छरीराद् उत्क्रामति सहैवैतैः सर्वैर् उत्क्रामति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.4</span><span class="bl-mr lang-mr">खण्ड 3.4</span></span>
+  <span><span class="deva verse-first">वाग् एवास्मिन् सर्वाणि नामान्यभिविसृज्यन्ते । वाचा सर्वाणि नामान्याप्नोति । प्राण एवास्मिन् सर्वे गन्धा अभिविसृज्यन्ते । प्राणेन सर्वा गन्धान् आप्नोति । चक्षुर् एवास्मिन् सर्वाणि रूपाण्यभिविसृज्यन्ते । चक्षुषा सर्वाणि रूपाण्याप्नोति । श्रोत्रम् एवास्मिन् सर्वे शब्दा अभिविसृज्यन्ते । श्रोत्रेण सर्वाञ् छब्दान् आप्नोति । मन एवास्मिन् सर्वाणि ध्यातान्यभिविसृज्यन्ते । मनसा सर्वाणि ध्यातान्याप्नोति । सह ह्येतावस्मिञ् छरीरे वसतः सहोत्क्रामतः । अथ यथास्मै प्रज्ञायै सर्वाणि भूतान्येकं भवन्ति । तद् व्याख्यास्यामः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.5</span><span class="bl-mr lang-mr">खण्ड 3.5</span></span>
+  <span><span class="deva verse-first">वाग् एवास्या एकम् अङ्गम् उदूऌहम् । तस्यै नाम परस्तात् प्रतिविहिता भूतमात्रा । प्राण एवास्या एकम् अङ्गम् उदूऌहम् । तस्य गन्धः परस्तात् प्रतिविहिता भूतमात्रा । चक्षुर् एवास्या एकम् अङ्गम् उदूऌहम् । तस्य रूपं परस्तात् प्रतिविहिता भूतमात्रा । श्रोत्रम् एवास्या एकम् अङ्गम् उदूऌहम् । तस्य शब्दः परस्तात् प्रतिविहिता भूतमात्रा । जिह्वैवास्या एकम् अङ्गम् उदूऌहम् । तस्या अन्नरसः परस्तात् प्रतिविहिता भूतमात्रा । हस्तावेवास्या एकम् अङ्गम् उदूऌहम् । तयोः कर्म परस्तात् प्रतिविहिता भूतमात्रा । शरीरमेवास्या एकम् अङ्गम् उदूऌहम् । तस्य सुखदुःखे परस्तात् प्रतिविहिता भूतमात्रा । उपस्थ एवास्या एकम् अङ्गम् उदूऌहम् । तस्यानन्दो रतिः प्रजातिः परस्तात् प्रतिविहिता भूतमात्रा । पादावेवास्या एकम् अङ्गम् उदूऌहम् । तयोर् इत्याः परस्तात् प्रतिविहिता भूतमात्रा । मन एवास्या एकम् अङ्गम् उदूऌहम् । तस्य धीः कामाः परस्तात् प्रतिविहिता भूतमात्रा ॥</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.6</span><span class="bl-mr lang-mr">खण्ड 3.6</span></span>
+  <span><span class="deva verse-first">प्रज्ञया वाचं समारुह्य वाचा सर्वाणि नामान्याप्नोति । प्रज्ञया प्राणं समारुह्य प्राणेन सर्वान् गन्धान् आप्नोति । प्रज्ञया चक्षुः समारुह्य चक्षुषा सर्वाणि रूपाण्याप्नोति । प्रज्ञया श्रोत्रं समारुह्य श्रोत्रेण सर्वाञ् छब्दान् आप्नोति । प्रज्ञया जिह्वां समारुह्य जिह्वया सर्वान् रसान् आप्नोति । प्रज्ञया हस्तौ समारुह्य हस्ताभ्यां सर्वाणि कर्माण्याप्नोति । प्रज्ञया शरीरं समारुह्य शरीरेण सुखदुःखे आप्नोति । प्रज्ञयोपस्थं समारुह्युपस्थेनानन्दं रतिं प्रजातिम् आप्नोति । प्रज्ञया पादौ समारुह्य पादाभ्यां सर्वा इत्या आप्नोति । प्रज्ञया मनः समारुह्य मनसा सर्वाणि ध्यातान्याप्नोति ।</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.7</span><span class="bl-mr lang-mr">खण्ड 3.7</span></span>
+  <span><span class="deva verse-first">न हि प्रज्ञापेता वाङ् नाम किंचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतन् नाम प्राज्ञासिषम् इति । न हि प्रज्ञापेतः प्राणो गन्धं कंचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतं गन्धं प्राज्ञासिषम् इति । न हि प्रज्ञापेतं चक्षू रूपं किंचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतद् रूपं प्राज्ञासिषम् इति । न हि प्रज्ञापेतं श्रोत्रं शब्दं कंचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतं शब्दं प्राज्ञासिषम् इति । न हि प्रज्ञापेता जिह्वान्नरसं कंचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतम् अन्नरसं प्राज्ञासिषम् इति । न हि प्रज्ञापेतौ हस्तौ कर्म किंचन प्रज्ञापयेताम् । अन्यत्र नौ मनो ऽभूद् इत्याहतुः । नावाम् एतत् कर्म प्राज्ञासिष्वेति । न हि प्रज्ञापेतं शरीरं न सुखं न दुःखं किंचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतं न सुखं न दुःखं प्राज्ञासिषम् इति । न हि प्रज्ञापेत उपस्थ आनन्दं न रतिं न प्रजातिं कांचन प्रज्ञापयेत् । अन्यत्र मे मनो ऽभूद् इत्याह । नाहम् एतम् आनन्दं न रतिं प्रजातिं प्राज्ञासिषम् इति । न हि प्रज्ञापेतौ पादाव् इत्यां कांचन प्रज्ञापयेत् । अन्यत्र नौ मनो ऽभूद् इत्याह । नावाम् एताम् इत्यां प्राज्ञासिष्वेति । न हि प्रज्ञापेता धीः कांचन सिध्येत्,न प्रज्ञातव्यं प्रज्ञायेत् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.8</span><span class="bl-mr lang-mr">खण्ड 3.8</span></span>
+  <span><span class="deva verse-first">न वाचं विजिज्ञासीति । वक्तारं विद्यात् । न गन्धं विजिज्ञासीति । घ्रातारं विद्यात् । न रूपं विजिज्ञासीति । द्रष्टारं विद्यात् । न शब्दं विजिज्ञासीति । श्रोतारं विद्यात् । नान्नरसं विजिज्ञासीति । अन्नरसस्य विज्ञातारं विद्यात् । न कर्म विजिज्ञासीति । कर्तारं विद्यात् । न सुखदुःखे विजिज्ञासीति । सुखदुःखयोर् विस्तारं विद्यात् । नानन्दं न रतिं न प्रजातिं विजिज्ञासीति । आनन्दस्य रतेः प्रजातेर् विज्ञातारं विद्यात् । नेत्यां विजिज्ञासीति । एतारं विद्यात् । न मनो विजिज्ञासीति । मन्तारं विद्यात् । ता वा एता दशैव भूतमात्रा अधिप्रज्ञम् । दश प्रज्ञामात्रा अधिभुतम् । यद् धि भूतमात्रा न स्युर् न प्रज्ञामात्राः स्युः । यद् वा प्रज्ञामात्रा न स्युर् न भूतमात्राः स्युः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3.9</span><span class="bl-mr lang-mr">खण्ड 3.9</span></span>
+  <span><span class="deva verse-first">न ह्यन्यतरतो रूपं किंचन सिध्येत् । नो एत नाना । तद् यथा रथस्यारेषु नेमिर् अर्पितः । नाभावरा अर्पिताः । एवम् एवैता भूतामात्राः प्रज्ञामात्रास्वर्पिताः । प्रज्ञामात्राः प्राणे ऽर्पिताः । स एष प्राण एव प्रज्ञात्मानन्तो ऽजरो ऽमृतो न साधुना कर्मणा भूयान् भवति नो एवासाधुना कनीयान् । एष ह्येव साधु कर्म कारयति तं यम् एभ्यो लोकेभ्य उन्निनीषते । एष उ एवासाधु कर्म कारयति तं यम् अधो निनीषते । एष लोकपालः । एष लोकाधिपतिः । एष लोकेशः । स म आत्मेति विद्यात् स म आत्मेति विद्यात् ॥</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-02/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites</div></a><a class="next" href="../adhyaya-04/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 4 — Bālāki and Ajātaśatru: The Persons in Sun and Moon, Sleep and the Self</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kauṣītaki Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कौषीतकि उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaushitaki-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

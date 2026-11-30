@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites — Kauṣītaki Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Kauṣītaki Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kauṣītaki</span><span class="bl-mr lang-mr">कौषीतकि</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites</span><span class="bl-mr lang-mr">अध्याय 2 — प्राणोपासना: ब्रह्मरूप प्राण, उक्थ आणि कर्मे</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites</span><span class="bl-mr lang-mr">अध्याय 2 — प्राणोपासना: ब्रह्मरूप प्राण, उक्थ आणि कर्मे</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः — प्राणोपासनानि</div>
+<p class="meta">&#x27;Prāṇa is Brahman,&#x27; say Kauṣītaki and Paiṅgya: the faculties attend on breath as its servants, and around that meditation the adhyāya gathers its rites — the inner Agnihotra, the worship of sun and moon, the greeting of the son, and the father&#x27;s handing-over · Khaṇḍas 2.1–2.15 khaṇḍas</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The second adhyāya is a handbook of meditation and rite, and its first word is its thesis: &#x27;Prāṇa is Brahman — thus said Kauṣītaki.&#x27; In Kauṣītaki&#x27;s picture the faculties are prāṇa&#x27;s household: the mind is its messenger, speech its housekeeper, the eye its guard, the ear its proclaimer, and all beings bring tribute to the one who knows it so (2.1). Paiṅgya teaches the same sentence with a different picture — in prāṇa each faculty stands firm behind the one before it, eye behind speech, ear behind eye, mind behind ear, prāṇa behind mind (2.2). Both khaṇḍas end with the secret of not begging: the one who knows is not refused twice, for those who refused him first come round and offer of themselves.</p><p>Then come the practices. The winning of the one treasure (ekadhana) makes a man dear to gods and men (2.3); the daiva smara is the rite of becoming beloved (2.4); and Pratardana&#x27;s saṃyamana, the &#x27;inner Agnihotra&#x27;, is the adhyāya&#x27;s quiet centre: so long as a man speaks he cannot breathe out, so he offers his breath into his speech, and when he breathes he offers his speech into his breath — two unending oblations made waking and sleeping (2.5). Śuṣkabhṛṅgāra teaches the uktha, the great chant of the Mahāvrata, as Brahman — to be meditated on as Ṛk, as Yajus, as Sāman, and as the breath that holds them (2.6). The three meditations of Sarvajit Kauṣītaki follow: the rising sun (2.7), the new moon (2.8) and the full moon addressed as Soma, king and five-mouthed Prajāpati (2.9); then the verse spoken over the wife&#x27;s heart (2.10) and the returning father&#x27;s greeting to his son — &#x27;You spring from every limb, you are born from the heart; you are the Self called son&#x27; (2.11).</p><p>The last four khaṇḍas turn from rite to doctrine. The daiva parimara, the &#x27;dying-around of the gods&#x27;, is taught twice, of the world and of the body: fire&#x27;s splendour, when it ceases to burn, goes to the sun, the sun&#x27;s to the moon, and so round — and in man, when speech ceases its splendour goes to the eye, the eye&#x27;s to the ear, until all rests in prāṇa (2.12–2.13). The niḥśreyasādāna tells how the faculties, each claiming to be the best, left the body one by one and found it could stand, sit and eat without each of them — but when prāṇa made to depart, it tore them all up like a horse tearing out the pegs of its tethers, and they begged it to remain as their chief (2.14). The adhyāya closes with the pitāputrīya saṃpradāna, the father&#x27;s handing-over: dying, he lays his speech, breath, eye, ear, tastes, deeds, pleasures, thoughts and wisdom into his son — &#x27;you are the sacrifice, you are Brahman, you are the world&#x27; (2.15).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा अध्याय उपासना व विधी यांची पुस्तिकाच आहे, आणि त्याचा पहिला शब्दच त्याचा सिद्धान्त आहे: &#x27;प्राण म्हणजे ब्रह्म — असे कौषीतकी म्हणाला.&#x27; कौषीतकीच्या चित्रात इंद्रिये प्राणाचे कुटुंब आहेत: मन त्याचा दूत, वाणी त्याची गृहपत्नी, नेत्र त्याचा रक्षक, कान त्याचा उद्घोषक, आणि जो त्याला असे जाणतो त्याला सर्व भूते खंडणी आणतात (2.1). पैंग्य हेच वाक्य वेगळ्या चित्राने शिकवतो — प्राणात प्रत्येक इंद्रिय आपल्या आधीच्यामागे स्थिर उभे असते, वाणीमागे नेत्र, नेत्रामागे कान, कानामागे मन, मनामागे प्राण (2.2). दोन्ही खंड &#x27;याचना न करणे&#x27; या रहस्याने संपतात: जाणणाऱ्याला दोनदा नकार मिळत नाही, कारण आधी नकार देणारेच वळून स्वतःहून देऊ करतात.</p><p>मग साधना येतात. एकधन मिळवणे मनुष्याला देवांना व माणसांना प्रिय करते (2.3); दैव स्मर हा प्रिय होण्याचा विधी आहे (2.4); आणि प्रतर्दनाचे साम्यमन, &#x27;आंतर अग्निहोत्र&#x27;, हा अध्यायाचा शांत केंद्रबिंदू आहे: जोपर्यंत मनुष्य बोलतो तोपर्यंत तो श्वास सोडू शकत नाही, म्हणून तो आपला श्वास आपल्या वाणीत अर्पण करतो, आणि श्वास घेताना वाणी श्वासात अर्पण करतो — जागेपणी व झोपेत केल्या जाणाऱ्या दोन अनंत आहुती (2.5). शुष्कभृंगार उक्थ, महाव्रताचे महान स्तोत्र, ब्रह्म म्हणून शिकवतो — ऋक् म्हणून, यजुस् म्हणून, सामन् म्हणून, आणि त्यांना धारण करणारा श्वास म्हणून त्याची उपासना करावी (2.6). सर्वजित कौषीतकीच्या तीन उपासना पुढे येतात: उगवता सूर्य (2.7), अमावास्येचा चंद्र (2.8) आणि राजा व पंचमुख प्रजापती म्हणून संबोधलेला पौर्णिमेचा सोम (2.9); मग पत्नीच्या हृदयावर बोलला जाणारा श्लोक (2.10) आणि परतणाऱ्या पित्याचे पुत्राला अभिवादन — &#x27;तू प्रत्येक अवयवातून उगवतोस, तू हृदयातून जन्मलास; तू पुत्र नावाचा आत्मा आहेस&#x27; (2.11).</p><p>शेवटचे चार खंड विधीकडून सिद्धान्ताकडे वळतात. दैव परिमर, &#x27;देवतांचे भोवती मरण&#x27;, दोनदा शिकवले जाते, जगाविषयी व शरीराविषयी: अग्नीचे तेज, तो जळणे थांबल्यावर, सूर्याकडे जाते, सूर्याचे चंद्राकडे, असे फिरत — आणि माणसात, वाणी थांबल्यावर तिचे तेज नेत्राकडे, नेत्राचे कानाकडे, अगदी सर्व प्राणात विश्रांत होईपर्यंत (2.12–2.13). निःश्रेयसादान सांगते की स्वतःला श्रेष्ठ म्हणणारी इंद्रिये एकेक करून शरीर सोडून गेली आणि त्यांच्यापैकी प्रत्येकाशिवाय शरीर उभे राहू, बसू व खाऊ शकते हे त्यांना आढळले — पण प्राण जाऊ लागला तेव्हा त्याने घोडा आपल्या बंधनांचे खुंटे उपटतो तसे त्या सर्वांना उपटले, आणि त्यांनी त्याला आपला प्रमुख म्हणून राहण्याची विनवणी केली (2.14). अध्याय पितापुत्रीय सम्प्रदानाने संपतो, पित्याच्या सुपूर्दगीने: मरताना तो आपली वाणी, श्वास, नेत्र, कान, रस, कर्मे, सुखे, विचार व बुद्धी आपल्या पुत्रात ठेवतो — &#x27;तू यज्ञ आहेस, तू ब्रह्म आहेस, तू जग आहेस&#x27; (2.15).</p></div>
+<ul class="themes lang-en"><li>&#x27;Prāṇa is Brahman&#x27;: Kauṣītaki&#x27;s household of the faculties, and Paiṅgya&#x27;s order of standing (2.1–2.2)</li><li>The rites of winning: the one treasure, and the daiva smara for becoming dear (2.3–2.4)</li><li>Pratardana&#x27;s inner Agnihotra: breath offered into speech, speech into breath (2.5)</li><li>The uktha as Brahman, and Sarvajit Kauṣītaki&#x27;s worship of sun and moon (2.6–2.9)</li><li>The verses for wife and son: the heart, and &#x27;you are the Self called son&#x27; (2.10–2.11)</li><li>The dying-around of the gods, the contest of the faculties, and the father&#x27;s handing-over (2.12–2.15)</li></ul><ul class="themes lang-mr"><li>&#x27;प्राण म्हणजे ब्रह्म&#x27;: कौषीतकीचे इंद्रिय-कुटुंब, आणि पैंग्याचा उभे राहण्याचा क्रम (2.1–2.2)</li><li>मिळवण्याचे विधी: एकधन, आणि प्रिय होण्यासाठी दैव स्मर (2.3–2.4)</li><li>प्रतर्दनाचे आंतर अग्निहोत्र: श्वास वाणीत अर्पण, वाणी श्वासात अर्पण (2.5)</li><li>उक्थ ब्रह्म म्हणून, आणि सर्वजित कौषीतकीची सूर्य व चंद्र यांची उपासना (2.6–2.9)</li><li>पत्नीसाठी व पुत्रासाठी श्लोक: हृदय, आणि &#x27;तू पुत्र नावाचा आत्मा आहेस&#x27; (2.10–2.11)</li><li>देवतांचे भोवती मरण, इंद्रियांची स्पर्धा, आणि पित्याची सुपूर्दगी (2.12–2.15)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="22"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">khaṇḍa</span><span class="bl-mr lang-mr">खण्ड</span> <input name="k" type="number" min="1" max="22" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2>Khaṇḍas</h2>
+
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.1</span><span class="bl-mr lang-mr">खण्ड 2.1</span></span>
+  <span><span class="deva verse-first">प्राणो ब्रह्मेति ह स्माह कौषीतकिः । तस्य वा एतस्य प्राणस्य ब्रह्मणो मनो दूतम्, चक्षुर् गोप्तृ, श्रोत्रं श्रावयितृ, वाक् परिवेष्ट्री । स यो ह वा एतस्य प्राणस्य ब्रह्मणो मनो दूतं वेद दूतवान् भवति । यश् चक्षुर् गोप्तृ गोप्तृमान् भवति । यः श्रोत्रं श्रावयितृ संश्रावयितृमान् भवति । यो वाचं परिवेष्ट्रीं परिवेष्ट्रीमान् भवति । तस्मै वा एतस्मै ब्रह्मण एता देवता अयाचमानाय बलिं हरन्ति । एवं हैवास्मै सर्वाणि भूतान्ययाचमानायैव बलिं हरन्ति य एवं वेद । तस्योपनिषन् न याचेद् इति । तद् यथा ग्रामं भिक्षित्वालब्ध्वुपविशेन् नाहम् अतो दत्तम् अश्नीयाम् इति । त एवैनम् उपमन्त्रयन्ते ये पुरस्तात् प्रत्याचक्षीरन् । एष धर्मो ऽयाचतो भवति । अन्नदास् त्वेवैनम् उपमन्त्रयन्ते - ददाम त इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.2</span><span class="bl-mr lang-mr">खण्ड 2.2</span></span>
+  <span><span class="deva verse-first">प्राणो ब्रह्मेति ह स्माह पैङ्ग्यः । तस्य वा एतस्य प्राणस्य ब्रह्मणो वाक् परस्ताच् चक्षुर् आरुन्धते । चक्षुः परस्तात्च् छ्रोत्रं आरुन्धते । श्रोत्रं परस्तान् मन आरुन्धथे । मनः परस्तात् प्राण आरुन्धते । तस्मै वा एतस्मै प्राणाय ब्रह्मण एता देवता अयाचमानाय बलिं हरन्ति । एवं हैवास्मै सर्वाणि भूतान्ययाचमानायैव बलिं हरन्ति । य एवं वेद तस्योपनिषन् न याचेद् इति । तद् यथा ग्रामं भिक्षित्वालब्ध्वुपविशेन् नाहम् अतो दत्तम् अश्नीयाम् इति । त एवैनम् उपमन्त्रयन्ते ये पुरस्तात् प्रत्याचक्षीरन् । एष धर्मो ऽयाचतो भवति । अन्नदास् त्वेवैनम् उपमन्त्रयन्ते - ददाम त इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.3</span><span class="bl-mr lang-mr">खण्ड 2.3</span></span>
+  <span><span class="deva verse-first">अथात एकधनावरोधनम् । य एकधनम् अभिध्यायात् पौर्णमास्यां वामावास्यायां वा शुद्धपक्षे वा पुण्ये नक्षत्र एतेषाम् एकस्मिन् पर्वण्यग्निम् उपसमाधाय परिसमुह्य परिस्तीर्य पर्युक्ष्य दक्षिणं आन्वाच्य स्रुवेणायहुतीर् जुहोति । वाङ् नाम देवतावरोधिनी सा मे ऽमुष्माद् इदम् अवरुन्ध्यात् तस्यै स्वाहा । प्राणो नाम देवतावरोधिनी सा मे ऽमुष्माद् इदम् अवरुन्ध्यात् तस्यै स्वाहा । श्रोत्रं नाम देवतावरोधिनी सा मे ऽमुष्माद् इदम् अवरुन्ध्यात् तस्यै स्वाहा । मनो नाम देवतावरोधिनी सा मे ऽमुष्माद् इदम् अवरुन्ध्यात् तस्यै स्वाहा । प्रज्ञा नाम देवतावरोधिनी सा मे ऽमुष्माद् इदम् अवरुन्ध्यात् तस्यै स्वाहा । अथ धूमगन्धं प्रजिघ्रायाज्यलेपनेनाङ्गान्यनुविमृज्य वाचंयमो ऽभिप्रव्रज्यार्थं ब्रूयाद् दूतं वा प्रहिणुयात् । लभते हैव ॥</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.4</span><span class="bl-mr lang-mr">खण्ड 2.4</span></span>
+  <span><span class="deva verse-first">अथातो दैवः स्मरः । यस्य प्रियो बुभूषेद् यस्यै येषां वा यासां वैतेषाम् एवैकस्मिन् पर्वण्येतयैवावृतैता आज्याहुतीर् जुहोति । वाचं ते मयि जुहोम्यसौ स्वाहा । प्राणं ते मयि जुहोम्यसौ स्वाहा । मयि चक्षुस् ते जुहोम्यसौ स्वाहा । श्रोत्रं ते मयि जुहोम्यसौ स्वाहा । मनस् ते मयि जुहोम्यसौ स्वाहा । प्रज्ञां ते मयि जुहोम्यसौ स्वाहेति । अथ धूमगन्धं प्रजिघ्रायाज्यलेपनेनाङ्गान्यनुविमृज्य वाचंयमो ऽभिप्रव्रज्य् संस्पर्शं जिगमिषेत् । अभिवाताद् वा तिष्ठेत् संभाषमाणः । प्रियो हैव भवति । स्मरते हैवास्य ॥</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.5</span><span class="bl-mr lang-mr">खण्ड 2.5</span></span>
+  <span><span class="deva verse-first">अथातः सांयमनं प्रातर्दनम् । आन्तरम् अग्निहोत्रम् इत्याचक्षते । यावद् वै पुरुषो भाषते न तावत् प्राणितुं शक्नोति । प्राणं तदा वाचि जुहोति । यावद् वै पुरुषः प्राणिति न तावद् भाषितुं शक्नोति । वाचं तदा प्राणे जुहोति । एते अनन्ते अमृते आहुती जाग्रच्च स्वपंश्च संततं जुहोति । अथ या अन्या आहुतयो ऽन्तवत्यस् ताः कर्ममय्यो हि भवन्ति । तद् ध स्मैतत् पूर्वे विद्वांसो ऽग्निहोत्रं न जुहवाञ्चक्रुः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.6</span><span class="bl-mr lang-mr">खण्ड 2.6</span></span>
+  <span><span class="deva verse-first">उक्थं ब्रह्मेति ह स्माह शुष्कभृङ्गारः । तद् ऋग् इत्युपासीत । सर्वाणि हास्मै भूतनि श्रैष्ठ्यायाभ्यच्यन्ते । तद् यजुर् इत्युपासीत । सर्वाणि हास्मै भूतानि श्रैष्ठ्याय युज्यन्ते । तत् साम इत्युपासीत । सर्वाणि हास्मै भूतानि श्रैष्ठ्याय संनमन्ते । तच् छ्रीर् इत्युपासीत् । तद् यश इत्युपासीत । तत् तेज इत्युपासीत । तद् यथैतच् छ्रीमत्तमं यशस्वितमं तेजस्वितमम् इति शस्त्रेषु भवति । एवं हैव स सर्वेषु भूतेषु श्रीमत्तमो यशस्वितमस् तेजसितमो भवति य एवं वेद । तद् एतद् ऐष्टिकं कर्म यम् आत्मानम् अध्वर्युः संस्करोति । तस्मिन् यजुर्मयं प्रवयति । यजुर्मय ऋङ्मयं होता । ऋङ्मये साममयम् उद्गाता । स एष त्रय्यै विद्याया आत्मा । एष उ एवैतद् इन्द्रस्यात्मा भवति य एवं वेद ॥</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.7</span><span class="bl-mr lang-mr">खण्ड 2.7</span></span>
+  <span><span class="deva verse-first">अथातः सर्वजितः कौषीतकेस् त्रीण्युपासनानि भवन्ति । सर्वजिद् ध स्म कौषीतकिर् उद्यन्तम् आदित्यम् उपतिष्ठते यज्ञोपवीतं कृत्वोदकम् आनीय त्रिः प्रसिच्योदकपात्रम् । वर्गो ऽसि पाप्मानं मे वृङ्धीति । एतयैवावृता मध्ये सन्तम् । उद्वर्गो ऽसि पाप्मानं म उद्वृङ्धीति । एतयैवावृतास्तं यन्तम् । संवर्गो ऽसि पाप्मानं मे संवृङ्धीति । तद् यद् अहोरात्राभ्यां पापं करोति सं तद् वृङ्क्ते । तथो एवैवं विद्वान् एतयैवावृतादित्यम् उपतिष्ठते । यद् अहोरात्राभ्यां पापं करोति सं तद् वृङ्क्ते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.8</span><span class="bl-mr lang-mr">खण्ड 2.8</span></span>
+  <span><span class="deva verse-first">अथ मासिमास्यावास्यायां वृत्तायां पश्चाच् चन्द्रमसं दृश्यमानम् उपतिष्ठेतैतयैवावृता । हरिततृणे वा प्रत्यस्य - यन् मे सुसीमं हृदयं दिवि चन्द्रमसि श्रितम् । मन्ये ऽहं मां तद् विद्वांसं माहं पुत्र्यम् अघं रुदम् ॥ इति । न ह्यस्मात् पूर्वा प्रजा प्रैतीति नु जातपुत्रस्य । अथाजातपुत्रस्य - आप्यायस्व समेतु ते, सं ते पयांसि सम् उ यन्तु वाजाः, यम् आदित्या अंशुम् आप्याययन्तीत्येतास् तिस्र ऋचो जपित्वा - मास्माकं प्राणेन प्रजया पशुभिर् आप्याययिष्ठाः । योऽ स्मान् द्वेष्टि यं च वयं द्विष्मस् तस्य प्राणेन प्रजया पशुभिर् आप्याययस्वेत्यैन्द्रीम् आवृतम् आवर्त आदित्यस्यावृतम् अन्वावर्त इति दक्षिणं बाहुम् अन्वावर्तते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.9</span><span class="bl-mr lang-mr">खण्ड 2.9</span></span>
+  <span><span class="deva verse-first">अथ पौर्णमास्यां पुरस्ताच् चन्द्रमसं दृश्यमानम् उपतिष्ठैतयैवावृता । सोमो राजासि विचक्षणः पञ्चमुखो ऽसि प्रजापतिः । ब्राह्मणस् त एकं मुखं तेन मुखेन राज्ञो ऽत्सि । तेन मुखेन मां अन्नादं कुरु । राजा त एकं मुखं तेन मुखेन विशो ऽत्सि । तेन मुखेन मां अन्नादं कुरु । श्येनस् त एकं मुखं तेन मुखेन पक्षिणो ऽत्सि । तेन मुखेन मां अन्नादं कुरु । अग्निष् ट एकं मुखं तेन मुखेनेमं लोकम् अत्सि । तेन मुखेन मां अन्नादं कुरु । त्वयि पञ्चमं मुखं तेन मुखेन सर्वाणि भूतान्य् अत्सि । तेन मुखेन मां अन्नादं कुरु । मास्माकं प्राणेन प्रजया पशुभिर् अपक्षेष्ठाः । योऽ स्मान् द्वेष्टि यं च वयं द्विष्मस् तस्य प्राणेन प्रजया पशुभिर् अपक्षीयस्वेति दैवीम् आवृतम् आवर्त आदित्यस्यावृतम् अन्वावर्त इति दक्षिणं बाहुम् अन्वावर्तते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.10</span><span class="bl-mr lang-mr">खण्ड 2.10</span></span>
+  <span><span class="deva verse-first">अथ संवेक्ष्यन् जायायै हृदयम् अभि मृशेत् - यत् ते सुसीमे हृदयं श्रितम् अन्तः प्रजापतौ । तेनामृतत्वस्येशाने मा त्वं पुत्र्यम् अघं नि गा इति ॥ न ह्यस्याः पूर्वा प्रजा प्रैतीति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.11</span><span class="bl-mr lang-mr">खण्ड 2.11</span></span>
+  <span><span class="deva verse-first">अथ प्रोष्यायन् पुत्रस्य मूर्धनम् अभिजिघ्रेत् - अङ्गाद् अङ्गात् संभवसि हृदयाद् अधि जायसे । आत्मा वै पुत्रनामासि स जीव शरदः शतम् इति नामास्य दधाति । अश्मा भव परशुर् भव, हिरण्यम् अस्तृतं भव । तेजो वै पुत्रानामासि स जीव शरदः शतम् इति नामास्य गृह्णाति । अथैनं परिगृह्णाति । येन प्रजापतिः प्रजाः पर्यगृह्णात् तद् अरिष्ट्यैतेन त्वा परिगृह्णामि, असाव् इति । अथास्य दक्षिणे कर्णे जपति - अस्मे प्रयन्धि मघवन्न् ऋजीषिन् इति । इन्द्रं श्रेष्ठानि द्रविणानि धेहीति सव्ये । मा भेत्था मा व्यथिष्ठाः शतं शरद आयुषः । जीवस्व पुत्र ते नाम्ना मूर्धानम् अभिजिघ्रामीति त्रिर् अस्य मूर्दानम् अभिजिघ्रेत् । गवां त्वां हिंकारेणाभिहिंकरोमीति त्रिर् अस्य मूर्धानम् अभिहिंकरोति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.12</span><span class="bl-mr lang-mr">खण्ड 2.12</span></span>
+  <span><span class="deva verse-first">अथतो दैवः परिमरः । एतद् वै ब्रह्म दीप्यते यद् अग्निर् ज्वलति । अथैतन् म्रियते यन् न ज्वलति । तस्यादित्यम् एव तेजो गच्छति वायुं प्राणः । एतद् वै ब्रह्म दीप्यते यद् आदित्यो दृश्यते । अथैतन् म्रियते यन् न दृश्यते । तस्य चन्द्रमसम् एव तेजो गच्छति वायुं प्राणः । एतद् वै ब्रह्म दीप्यते यच् चन्द्रमा दृश्यते । अथैतन् म्रियते यन् न दृश्यते । तस्य विद्युतम् एव तेजो गच्छति वायुं प्राणः । एतद् वै ब्रह्म दीप्यते यद् विद्युद् विद्योतते । अथैतन् म्रियते यन् न विद्योतते । तस्यादिश एव तेजो गच्छति वायुं प्राणः । ता वा एता सर्वा देवता वायुम् एव प्रविश्य वायौ मृत्वा न मृच्छन्ते । तस्माद् एव पुनरुदीरते । इत्यधिदैवम् । अथाध्यात्मम् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.13</span><span class="bl-mr lang-mr">खण्ड 2.13</span></span>
+  <span><span class="deva verse-first">एतद् वै ब्रह्म दीप्यते यद् वाचा वदति । अथैतन् म्रियते यन् न वदति । तस्य चक्षुर् एव तेजो गच्छति । प्राणं प्राणः । एतद् वै ब्रह्म दीप्यते यच् चक्षुषा पश्यति । अथैतन् म्रियते यन् न पश्यति । तस्य श्रोत्रम् एव तेजो गच्छति । प्राणं प्राणः । एतद् वै ब्रह्म दीप्यते यच् छ्रोत्रेण शृणोति । अथैतन् म्रियते यन् न शृणोति । तस्य मन एव तेजो गच्छति । प्राणं प्राणः । एतद् वै ब्रह्म दीप्यते यन् मनसा ध्यायति । अथैतन् म्रियते यन् न ध्यायति । तस्य प्राणम् एव तेजो गच्छति । प्राणं प्राणः । ता वा एता सर्वा देवता प्राणम् एव प्रविश्य प्राणे मृत्वा न मृच्छन्ते । तस्माद् एव पुनर् उदीरते । तद् यद् इह वा एवं विद्वांसम् उभौ पर्वताव् अभिप्रवर्तेयातां दक्षिणश्चोत्तरश् च तुस्तूर्षमाणौ न हैनं स्तृण्वीयाताम् । अथ य एनं द्विषन्ति यांश् च स्वयं द्वेष्टि त एवैनं परिम्रियन्ते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.14</span><span class="bl-mr lang-mr">खण्ड 2.14</span></span>
+  <span><span class="deva verse-first">अथातो निःश्रेयसादानम् । एता ह वै देवता अहंश्रेयसे विविदमाना अस्माच् छरीराद् उच्चक्रमुः । तद् ध पपात, शुष्कं दारुभूतं शिश्ये । अथैनद् वाक् प्रविवेश । तद् वाचा वदच् छिश्य एव । अथैनच् चक्षुः प्रविवेश । तद् वाचा वदच् चक्षुषा पश्यच् छिश्य एव । अथैनच् छ्रोत्रं प्रविवेश । तद् वाचा वदच् चक्षुषा पश्यच् छ्रोत्रेण शृण्वच् छिश्य एव । अथैनन् मनः प्रविवेश । तद् वाचा वदच् चक्षुषा पश्यच् छ्रोत्रेण शृण्वन् मनसा ध्यायच् छिश्य एव । अथैनत् प्राणः प्रविवेश । तत् तत एव समुत्तस्थौ । ता वा एता सर्वा देवता प्राणे निःश्रेयसं विदित्वा प्राणम् एव प्रज्ञात्मानम् अभिसंभूय सहैवैतैः सर्वैर् अस्माच् छरीराद् उच्चक्रमुः । ते वायुप्रतिष्ठा आकाशात्मानः स्वर् ईयुः । तथो एवैवं विद्वान् प्राणे निःश्रेयसं विदित्वा प्राणम् एव प्रज्ञात्मानम् अभिसंभूय सहैवैतैः सर्वैर् अस्माच् छरीराद् उत्क्रामति । स वायुप्रतिष्ठ आकाशात्मा स्वर् एति । स तद् गच्छति यत्रैते देवाः । तत् प्राप्य यद् अमृता देवाः । तद् अमृतो भवति य एवं वेद ॥</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.15</span><span class="bl-mr lang-mr">खण्ड 2.15</span></span>
+  <span><span class="deva verse-first">अथातः पितापुत्रीयं संप्रदानम् इति चाचक्षते । पिता पुत्रं प्रेष्यन्न् आह्वयति । नवैस् तृणैर् अगारं संस्तीर्याग्निम् उपसमाधायोदकुम्भं सपात्रम् उपनिधायाहतेन वाससा संप्रच्छन्नः पिता शेते । एत्य पुत्र उपरिष्टाद् अभिनिपद्यत इन्द्रियैर् इन्द्रियाणि संस्पृश्य । अपि वास्मा आसीनायाभिमुखायैव संप्रदद्यात् । अथास्मै संप्रयच्छति । वाचं मे त्वयि दधानीति पिता । वाचं ते मयि दध इति पुत्रः । प्राणं मे त्वयि दधानीति पिता । प्राणं ते मयि दध इति पुत्रः । चक्षुर् मे त्वयि दधानीति पिता । चक्षुस् ते मयि दध इति पुत्रः । श्रोत्रं मे त्वयि दधानीति पिता । श्रोत्रं ते मयि दध इति पुत्रः । अन्नरसान् मे त्वयि दधानीति पिता । अन्नरसांस् ते मयि दध इति पुत्रः । कर्माणि मे त्वयि दधानीति पिता । कर्माणि ते मयि दध इति पुत्रः । सुखदुःखे मे त्वयि दधानीति पिता । सुखदुःखे ते मयि दध इति पुत्रः । आनन्दं रतिं प्रजातिं मे त्वयि दधानीति पिता । आनन्दं रतिं प्रजातिं ते मयि दध इति पुत्रः । इत्यां मे त्वयि दधानीति पिता । इत्यां ते मयि दध इति पुत्रः । धियो विज्ञातव्यं कामान् मे त्वयि दधानीति पिता । धियो विज्ञातव्यं कामांस् ते मयि दध इति पुत्रः । मनो मे त्वयि दधानीति पिता । मनस् ते मयि दध इति पुत्रः । प्रज्ञां मे त्वयि दधानीति पिता । प्रज्ञां ते मयि दध इति पुत्रः । यद् उ वा उपाभिगदः स्यात् समासेनैव ब्रूयात् । प्राणान् मे त्वयि दधानीति पिता । प्राणांस् ते मयि दध इति पुत्रः । अथ दक्षिणावृद् उपनिष्क्रामति । तं पित्रानुमन्त्रयते । यशो ब्रह्मवर्चसं कीर्तिस् त्वा जुषताम् इति । अथेतरः सव्यम् अन्वंसम् अभ्यवेक्षते । पाणिनान्तर्धाय वसनान्तेन वा प्रच्छाद्य स्वर्गांल् लोकान् कामान् आप्नुहीति । स यद्युगदः स्यात् पुत्रस्यैश्वर्ये पिता वसेत् । परि वा व्रजेत् । यद्यु वै प्रेयात् तथैवैनं समापयेयुः । यथा समापयितव्यो भवति यथा समापयितव्यो भवति ॥</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-01/index.html"><div class="lbl">&larr; Previous adhyāya</div><div>Adhyāya 1 — The Path of the Gods: Citra Gāṅgyāyani and the Journey to Brahman&#x27;s World</div></a><a class="next" href="../adhyaya-03/index.html"><div class="lbl">Next adhyāya &rarr;</div><div>Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kauṣītaki Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कौषीतकि उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaushitaki-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

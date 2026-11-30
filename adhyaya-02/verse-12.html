@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kauṣītaki 2.5 — Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites: “अथातः सांयमनं प्रातर्दनम् । आन्तरम् अग्निहोत्रम् इत्याचक्षते । यावद् वै पुरुषो भाषते न तावत्…” — English and Marathi translation, word-by-word analysis and commentary. Kauṣītaki Upaniṣad Study.">
+<title>Kauṣītaki 2.5 — Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Kauṣītaki Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Kauṣītaki</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Adhyāya 2 — Prāṇa Meditations: Prāṇa as Brahman, the Uktha and the Rites</a><span>&rsaquo;</span>
+  <span class="here">Khaṇḍa 2.5</span>
+</div>
+<h1>Khaṇḍa 2.5</h1>
+<p class="meta">Adhyāya 2 &middot; द्वितीयोऽध्यायः — प्राणोपासनानि &middot; Khaṇḍa 12 of 51</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 9 sentence(s) (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">अथातः सांयमनं प्रातर्दनम् । आन्तरम् अग्निहोत्रम् इत्याचक्षते । यावद् वै पुरुषो भाषते न तावत् प्राणितुं शक्नोति । प्राणं तदा वाचि जुहोति । यावद् वै पुरुषः प्राणिति न तावद् भाषितुं शक्नोति । वाचं तदा प्राणे जुहोति । एते अनन्ते अमृते आहुती जाग्रच्च स्वपंश्च संततं जुहोति । अथ या अन्या आहुतयो ऽन्तवत्यस् ताः कर्ममय्यो हि भवन्ति । तद् ध स्मैतत् पूर्वे विद्वांसो ऽग्निहोत्रं न जुहवाञ्चक्रुः ॥</div>
+  <div class="verse-iast">athātaḥ sāṃyamanaṃ prātardanam | āntaram agnihotram ityācakṣate | yāvad vai puruṣo bhāṣate na tāvat prāṇituṃ śaknoti | prāṇaṃ tadā vāci juhoti | yāvad vai puruṣaḥ prāṇiti na tāvad bhāṣituṃ śaknoti | vācaṃ tadā prāṇe juhoti | ete anante amṛte āhutī jāgracca svapaṃśca saṃtataṃ juhoti | atha yā anyā āhutayo &#x27;ntavatyas tāḥ karmamayyo hi bhavanti | tad dha smaitat pūrve vidvāṃso &#x27;gnihotraṃ na juhavāñcakruḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अथ अतः सांयमनम् प्रातर्दनम् । आन्तरम् अग्निहोत्रम् इति आचक्षते । यावत् वै पुरुषः भाषते न तावत् प्राणितुम् शक्नोति । प्राणम् तदा वाचि जुहोति । यावत् वै पुरुषः प्राणिति न तावत् भाषितुम् शक्नोति । वाचम् तदा प्राणे जुहोति । एते अनन्ते अमृते आहुती जाग्रत् च स्वपन् च संततम् जुहोति । अथ याः अन्याः आहुतयः अन्तवत्यः ताः कर्ममय्यः हि भवन्ति । तत् ह स्म एतत् पूर्वे विद्वांसः अग्निहोत्रम् न जुहवाम् चक्रुः ।</div><div class="vig-iast">atha ataḥ sāṃyamanam prātardanam | āntaram agnihotram iti ācakṣate | yāvat vai puruṣaḥ bhāṣate na tāvat prāṇitum śaknoti | prāṇam tadā vāci juhoti | yāvat vai puruṣaḥ prāṇiti na tāvat bhāṣitum śaknoti | vācam tadā prāṇe juhoti | ete anante amṛte āhutī jāgrat ca svapan ca saṃtatam juhoti | atha yāḥ anyāḥ āhutayaḥ antavatyaḥ tāḥ karmamayyaḥ hi bhavanti | tat ha sma etat pūrve vidvāṃsaḥ agnihotram na juhavām cakruḥ |</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अथ अतः सांयमनम् प्रातर्दनम् (कथ्यते) । आन्तरम् अग्निहोत्रम् इति आचक्षते । यावत् वै पुरुषः भाषते न तावत् प्राणितुम् शक्नोति । प्राणम् तदा वाचि जुहोति । यावत् वै पुरुषः प्राणिति न तावत् भाषितुम् शक्नोति । वाचम् तदा प्राणे जुहोति । एते अनन्ते अमृते आहुती जाग्रत् च स्वपन् च संततम् जुहोति । अथ याः अन्याः आहुतयः अन्तवत्यः ताः कर्ममय्यः हि भवन्ति । तत् ह स्म एतत् पूर्वे विद्वांसः अग्निहोत्रम् न जुहवाम् चक्रुः ।</div><div class="vig-iast">atha ataḥ sāṃyamanam prātardanam (kathyate) | āntaram agnihotram iti ācakṣate | yāvat vai puruṣaḥ bhāṣate na tāvat prāṇitum śaknoti | prāṇam tadā vāci juhoti | yāvat vai puruṣaḥ prāṇiti na tāvat bhāṣitum śaknoti | vācam tadā prāṇe juhoti | ete anante amṛte āhutī jāgrat ca svapan ca saṃtatam juhoti | atha yāḥ anyāḥ āhutayaḥ antavatyaḥ tāḥ karmamayyaḥ hi bhavanti | tat ha sma etat pūrve vidvāṃsaḥ agnihotram na juhavām cakruḥ |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Now follows the restraint (saṃyamana) instituted by Pratardana (the son of Divodāsa): they call it the inner Agni-hotra. So long as a man speaks, he cannot breathe, he offers all the while his prāṇa (breath) in his speech. And so long as a man breathes, he cannot speak, he offers all the while his speech in his breath. These two endless and immortal oblations he offers always, whether waking or sleeping. Whatever other oblations there are (those, e.g., of the ordinary Agnihotra, consisting of milk and other things), they have an end, for they consist of works (which, like all works, have an end). The ancients, knowing this (the best Agnihotra), did not offer the (ordinary) Agnihotra.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता प्रतर्दनाने (दिवोदासाच्या पुत्राने) स्थापित केलेला संयमन सांगितला जातो: त्याला आंतरिक अग्निहोत्र म्हणतात. जोपर्यंत मनुष्य बोलतो, तोपर्यंत तो श्वास घेऊ शकत नाही; त्या सर्व वेळात तो आपला प्राण (श्वास) आपल्या वाणीत अर्पण करत असतो. आणि जोपर्यंत मनुष्य श्वास घेतो, तोपर्यंत तो बोलू शकत नाही; त्या सर्व वेळात तो आपली वाणी आपल्या श्वासात अर्पण करत असतो. या दोन अनंत व अमर आहुती तो जागा असो वा झोपलेला असो, नेहमी अर्पण करत असतो. इतर ज्या आहुती आहेत (उदाहरणार्थ, दूध व इतर पदार्थांच्या सामान्य अग्निहोत्राच्या), त्यांना शेवट आहे, कारण त्या कर्मांनी बनलेल्या असतात (जी कर्मे, सर्व कर्मांप्रमाणे, शेवट पावतात). प्राचीन लोक, हे (सर्वोत्तम अग्निहोत्र) जाणून, (सामान्य) अग्निहोत्र अर्पण करत नसत.</p></div></div>
+</div>
+
+<h2>शङ्करानन्ददीपिका &middot; Śaṅkarānanda's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>इदानीं प्राणोपासकस्याग्निहोत्रफलं विवक्षुराध्यात्मिकमग्निहोत्रमाह । अथ प्राणब्रह्मोपासनानन्तरम् । अतः यस्मादग्निहोत्रफलस्येच्छावान् बाह्यमग्निहोत्रमनुष्ठातुमशक्तोऽनिच्छुर्वा अस्मात् कारणात् संयमनम् । सम्यग्यमनमहिंसादिकं यत् तत् संयमनम् । प्रातर्दनं प्रतर्दनेन देवोदासिनानुष्ठितत्वेन तन्नामाङ्कितं प्रातर्दनम् । आन्तरमग्निहोत्रमिति चाचक्षते । आन्तरं बाह्यसाधननिरपेक्षमग्निहोत्रनामाङ्कितं कर्मेत्याचक्षते अनेन प्रकारेण कथयन्ति । चकारोऽग्निहोत्रान्तरत्वयोः प्रत्येकं मिलितयोरपि सञ्ज्ञावसमुच्चयार्थः ।</p><p>* यत्सम्बन्धि तत् संयमनमिति ।</p><p>विद्वांसो यदान्तरमित्याचक्षते तदत्र वाक्प्राणयोरमितव्यापारकर्तृत्वमाह । यावद् यत्परिमाणं वै प्रसिद्धं पुरुषः पुरुषाकारशरीरधारी जन्तुर्भाषते वाग्व्यापारं करोति न तावत् प्राणितुं शक्नोति वाग्व्यापारपरिमाणं प्राणव्यापारं कर्तुं न शक्नोति । अथवा वाक्प्राणयोः समकालं व्यापारं वारयति यावदित्यादिना । अस्मिन् पक्षे यावत्तावच्छब्दौ कालपरौ व्याख्येयौ । प्राणं वाग्व्यापारे सति स्वव्यापारशून्यं वाचो न्यूनव्यापारं दधिपयःसमानं तदा तस्मिन् वाग्व्यापारकाले वाचि व्यापारत्वेनाधिकायामग्निसमानायां जुहोति होमं करोति । वाक्समानधर्मत्वं प्राणस्य प्राणसमानधर्मत्वं वाचश्च । ह यावद् वै पुरुषः प्राणिति न तावद् भाषितुं शक्नोति वाचं तदा प्राणे जुहोति स्पष्टम् । सिद्धं हि वदन् श्वसिति श्वसन् वदतीति सर्वजनीनम् ।</p><p>इदानीमग्निहोत्रमाह । एते वाक्प्राणरूपे उक्ते अनन्ते असङ्ख्यातव्यापाराधारे परस्पराग्नौ प्रविशन्त्यावप्यक्लीणे वा । अत आहुती । अन्तवद् विद्यते यतोऽन्तशून्ये ततोऽमृतरूपे आहुती । अमृतत्वफलहेतुत्वादमृताहुती । जाग्रच्च स्वपंश्च जाग्रति स्वप्ने च । चकारो जाग्रत्स्वप्नयोरितरेतरयोगार्थः । सन्ततं निरन्तरमागम्भनिगमनाद्युत्तरश्वासमव्यवच्छिन्नं भोजनाच्छादनादिव्यवधानशून्यम् । न हि वाक्श्वसनयोरन्यतरेण शून्यः कालो जीवतः । जुहोति होमं करोति होमबुद्धिं कुर्यादित्यर्थः । एतदग्निहोत्रं स्वातुमन्यं निन्दति ।</p><p>अथ पक्षान्तरे याः प्रसिद्धाः पयोदध्यादिद्रव्यसाध्या अन्याः वाक्प्राणाहुतिभ्यां व्यतिरिक्ता आहुतयः आसेचनान्ता देवतामुद्दिश्य द्रव्यत्यागाः अन्तवत्यः स्वरूपेण फलतोऽपि नाशवत्यः । तत्र हेतुमाह । ता वाक्प्राणाहुतिभ्यामन्यत्वेन प्रसिद्धाः कर्ममय्यः शरीरव्यापारसाध्याः कृतकाः फलतः स्वरूपतश्च हि यस्मात् तस्मादन्तवत्यो भवन्ति । स्पष्टम् । अस्याग्निहोत्रस्य ज्ञाने सर्वसङ्गपरित्यागलक्षणं सन्न्यासमाह । एतद् ध वैव पूर्वे विद्वांसः । ह प्रसिद्धाः । वै स्मर्यमाणाः । पूर्वेऽतीताः । एतद्विद्वांसो वाचि अग्नौ भाषणव्यापारवत्यां प्राण आज्यं निःश्वासोच्छ्वासव्यापारशून्यं हूयते । प्राणे चाग्नौ निःश्वासोच्छ्वासव्यापारवति वागाज्यं भाषणव्यापारशून्यं हूयत इत्येतज्ज्ञानवन्तः । अग्निहोत्रं न जुहवाञ्चक्रुः । अग्निहोत्रदानं न कृतवन्तः । सर्वसङ्गपरित्यागलक्षणं सन्न्यासं कृतवन्त इत्यर्थः ॥ ५ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Now, intending to state the fruit of the agnihotra for the worshipper of prāṇa, he states the internal agnihotra. &#x27;Atha&#x27; — after the meditation on prāṇa-Brahman. &#x27;Ataḥ&#x27; — because, being desirous of the fruit of the agnihotra, he is unable or unwilling to perform the external agnihotra, for this reason: saṃyamana. That in which there is proper restraining (samyag-yamana), non-injury and so on, is saṃyamana. Prātardana: marked with that name because it was performed by Pratardana, son of Devodāsa. &#x27;Āntaram agnihotram iti cācakṣate&#x27; — and they call it the internal agnihotra, the rite marked with the name agnihotra which is internal, independent of external instruments; they describe it in this manner. The word ca serves to combine the two names, [saṃyamana and prātardana,] each separately and also jointly.</p><p>* &#x27;Yat-sambandhi tat saṃyamanam&#x27; is the reading.</p><p>That which the knowers call internal — here the unbounded activity of speech and prāṇa as agents is stated. &#x27;Yāvat&#x27; — for as much, for as long a measure as — &#x27;vai&#x27; — well known — a puruṣa, a creature bearing a human-shaped body, speaks, performs the activity of speech, for so long he is not able to breathe: he is not able to perform the activity of prāṇa for the measure of the activity of speech. Or else, by &#x27;yāvat&#x27; and so on he bars the simultaneous activity of speech and prāṇa; in this interpretation the words yāvat and tāvat are to be explained as referring to time. Prāṇa, when there is activity of speech, being itself devoid of activity, the lesser activity as compared with speech — like curds and milk — at that time, in that period of speech&#x27;s activity, he offers (juhoti), makes an offering, into speech, which is the greater in point of activity and is like fire. Speech and prāṇa have each the nature of the other. &#x27;Ha yāvad vai puruṣaḥ prāṇiti na tāvad bhāṣituṃ śaknoti; vācaṃ tadā prāṇe juhoti&#x27; — clear. For it is established and known to everyone: breathing, he speaks; speaking, he breathes.</p><p>Now the agnihotra is stated. &#x27;Ete&#x27; — these two stated ones in the form of speech and prāṇa; &#x27;anante&#x27; — resting on innumerable activities, though entering into each other as fire, or though unwasted; &#x27;ata āhutī&#x27; — therefore oblations; &#x27;antavad vidyate yato &#x27;ntaśūnye tato &#x27;mṛtarūpe āhutī&#x27; — since there is that which has an end, [these,] being devoid of end, are therefore oblations whose nature is immortal; they are immortal oblations because they are causes of the fruit of immortality. &#x27;Jāgrac ca svapaṃś ca&#x27; — waking and sleeping, in waking and in sleep; the word ca serves to join waking and sleep with each other. &#x27;Santatam&#x27; — uninterruptedly, unbrokenly from the following breath onward through coming and going, devoid of interruption by eating, covering and so on. For there is no time of a living being that is devoid of one of the two, speech and breathing. &#x27;Juhoti&#x27; — he makes an offering; that is, he should form the awareness of offering. This agnihotra censures another who would make an offering.</p><p>But in the alternative: &#x27;yāḥ&#x27; — the well-known; &#x27;anyāḥ&#x27; — other oblations effected by substances such as milk and curds, distinct from the oblations of speech and prāṇa; &#x27;āsecanāntāḥ&#x27; — offerings of substances with a deity in view, ending in the pouring out; &#x27;antavatyaḥ&#x27; — having an end, perishable both in nature and in fruit. The reason for this is stated: &#x27;tāḥ&#x27; — those well known as other than the oblations of speech and prāṇa — since they are &#x27;karmamayyaḥ,&#x27; effected by bodily activity, &#x27;kṛtakāḥ,&#x27; made, they are therefore perishable in fruit and in nature. Clear. For the knowledge of this agnihotra, renunciation (sannyāsa) characterised by the abandonment of all attachment is stated. &#x27;Etad dha vaiva pūrve vidvāṃsaḥ&#x27; — ha, well known; vai, remembered; pūrve, those of former times; etad-vidvāṃsaḥ, those who had this knowledge: that in speech, the fire possessed of the activity of speaking, prāṇa, possessed of the activity of exhaling and inhaling, is offered when devoid of the activity of exhaling and inhaling, and that in prāṇa, the fire possessed of the activity of exhaling and inhaling, speech, the ghee, is offered when devoid of the activity of speaking — those who knew this. &#x27;Agnihotraṃ na juhavāṃcakruḥ&#x27; — they did not make the offering of the agnihotra; that is, they performed renunciation characterised by the abandonment of all attachment. ॥5॥</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता, प्राण-उपासकासाठी अग्निहोत्राचे फळ सांगण्याच्या हेतूने, तो आंतरिक अग्निहोत्र सांगतो. ‘अथ’ — प्राण-ब्रह्माच्या ध्यानानंतर. ‘अतः’ — अग्निहोत्राच्या फळाची इच्छा असल्याने तो बाह्य अग्निहोत्र करण्यास असमर्थ किंवा अनिच्छुक असल्याने, या कारणाने: संयमन. ज्यात योग्य आवरणे (सम्यग्-यमन), अहिंसा वगैरे आहे ते संयमन. प्रातर्दन: देवोदासाचा पुत्र प्रतर्दन याने केले असल्याने त्या नावाने ओळखलेले. ‘आन्तरम् अग्निहोत्रम् इति चाचक्षते’ — आणि त्याला आंतरिक अग्निहोत्र म्हणतात, अग्निहोत्र या नावाने ओळखला जाणारा, आंतरिक, बाह्य साधनांपासून स्वतंत्र असलेला विधी; ते अशा प्रकारे त्याचे वर्णन करतात. ‘च’ शब्द दोन नावे, [संयमन व प्रातर्दन,] प्रत्येक स्वतंत्रपणे व एकत्रही, जोडण्यासाठी आहे.</p><p>* ‘यत्-संबंधि तत् संयमनम्’ हा पाठ आहे.</p><p>ज्ञाते ज्याला आंतरिक म्हणतात ते — येथे वाणी व प्राण यांची कर्ते म्हणून अमर्याद क्रिया सांगितली आहे. ‘यावत्’ — जितक्या, जितक्या काळाच्या मापासाठी — ‘वै’ — सुप्रसिद्ध — पुरुष, मानवी आकाराचा देह धारण केलेला जीव, बोलतो, वाणीची क्रिया करतो, तितका वेळ तो श्वास घेण्यास समर्थ नसतो: वाणीच्या क्रियेच्या मापासाठी तो प्राणाची क्रिया करण्यास समर्थ नसतो. किंवा असे, ‘यावत्’ वगैरे शब्दांनी तो वाणी व प्राण यांच्या एकाच वेळच्या क्रियेला प्रतिबंध करतो; या अर्थात ‘यावत्’ व ‘तावत्’ हे शब्द काळाचा निर्देश करणारे म्हणून समजावेत. प्राण, वाणीची क्रिया असताना, स्वतः क्रियाविरहित असून, वाणीच्या तुलनेने कमी क्रिया असलेला — दही व दुधाप्रमाणे — त्या वेळी, वाणीच्या क्रियेच्या त्या काळात, तो वाणीत, जी क्रियेच्या बाबतीत मोठी असून अग्नीसारखी आहे, अर्पण करतो (जुहोति), आहुती देतो. वाणी व प्राण यांपैकी प्रत्येकाला दुसऱ्याचे स्वरूप आहे. ‘ह यावद् वै पुरुषः प्राणिति न तावद् भाषितुं शक्नोति; वाचं तदा प्राणे जुहोति’ — स्पष्ट आहे. कारण हे सिद्ध व सर्वांना ज्ञात आहे: श्वास घेत, तो बोलतो; बोलत, तो श्वास घेतो.</p><p>आता अग्निहोत्र सांगितले जाते. ‘एते’ — वाणी व प्राण यांच्या रूपातील हे सांगितलेले दोन; ‘अनन्ते’ — असंख्य क्रियांवर अवलंबून असलेले, जरी प्रत्येक दुसऱ्यात अग्नी म्हणून प्रवेश करत असले, किंवा क्षय न पावलेले; ‘अत आहुती’ — म्हणून आहुती; ‘अन्तवद् विद्यते यतो अन्तशून्ये ततो अमृतरूपे आहुती’ — ज्याला शेवट आहे असे (काही) असल्याने, [हे,] शेवटविरहित असल्याने, म्हणून अमर स्वरूपाच्या आहुती आहेत; त्या अमर आहुती आहेत कारण त्या अमरत्वाच्या फळाची कारणे आहेत. ‘जाग्रच् च स्वपंश् च’ — जागेपण व झोप, जागेपणी व झोपेत; ‘च’ शब्द जागेपण व झोप एकमेकांशी जोडण्यासाठी आहे. ‘संततम्’ — अखंडपणे, पुढील श्वासापासून येण्या-जाण्यातून अखंड, खाणे, झाकणे वगैरेने खंडित न झालेले. कारण जीवाचा असा कोणताही काळ नाही जो वाणी व श्वास यांपैकी एकाविरहित असेल. ‘जुहोति’ — तो आहुती देतो; म्हणजे त्याने अर्पण करण्याची जाणीव निर्माण करावी. हे अग्निहोत्र अर्पण करणाऱ्या दुसऱ्याची निंदा करते.</p><p>पण पर्यायी अर्थात: ‘याः’ — सुप्रसिद्ध; ‘अन्याः’ — वाणी व प्राण यांच्या आहुतींपेक्षा वेगळ्या, दूध व दही सारख्या पदार्थांनी सिद्ध झालेल्या इतर आहुती; ‘आसेचनान्ताः’ — देवतेला उद्देशून पदार्थांची अर्पणे, ओतण्याने शेवट पावणारी; ‘अन्तवत्यः’ — शेवट असलेल्या, स्वरूपानेही व फळानेही नाशवंत. याचे कारण सांगितले आहे: ‘ताः’ — वाणी व प्राण यांच्या आहुतींपेक्षा वेगळ्या म्हणून सुप्रसिद्ध असलेल्या त्या — ‘कर्ममय्यः’, शारीरिक क्रियेने सिद्ध झालेल्या, ‘कृतकाः’, बनवलेल्या असल्याने, म्हणून फळातही व स्वरूपातही नाशवंत आहेत. स्पष्ट आहे. या अग्निहोत्राच्या ज्ञानासाठी, सर्व आसक्तीच्या त्यागाने युक्त संन्यास सांगितला आहे. ‘एतद् ध वैव पूर्वे विद्वांसः’ — ‘ह’, सुप्रसिद्ध; ‘वै’, स्मरणात असलेले; ‘पूर्वे’, पूर्वीच्या काळातील; ‘एतद्-विद्वांसः’, ज्यांना हे ज्ञान होते: की वाणीत, बोलण्याची क्रिया असलेल्या अग्नीत, प्राण, उच्छ्वास व निःश्वासाची क्रिया असलेला, उच्छ्वास व निःश्वासाच्या क्रियेपासून विरहित असताना अर्पण केला जातो, आणि प्राणात, उच्छ्वास व निःश्वासाची क्रिया असलेल्या अग्नीत, वाणी, तूप, बोलण्याच्या क्रियेपासून विरहित असताना अर्पण केली जाते — हे ज्यांना माहीत होते. ‘अग्निहोत्रं न जुहवांचक्रुः’ — त्यांनी अग्निहोत्राची आहुती दिली नाही; म्हणजे त्यांनी सर्व आसक्तीच्या त्यागाने युक्त संन्यास केला. ॥५॥</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सांयमनम्</span>
+    <span class="word-iast">sāṃyamanam</span>
+  </div>
+  <div><span class="word-grammar">neut. noun, acc. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: sāṃyamanaṃ</div>
+  <p class="word-meaning lang-en">restraint, self-control — the Dīpikā: samyag-yamana, right restraint such as non-violence; GRETIL writes sāṃyamanaṃ, the Dīpikā saṃyamanam, and Wikisource reads sāyam annaṃ</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संयम, आत्मनियंत्रण — दीपिका: सम्यग्-यमन, अहिंसेसारखा योग्य संयम; GRETIL ‘सांयमनम्’ असे लिहिते, दीपिका ‘संयमनम्’, आणि Wikisource ‘सायम् अन्नम्’ असे वाचते</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रातर्दनम्</span>
+    <span class="word-iast">prātardanam</span>
+  </div>
+  <div><span class="word-grammar">adjective, acc. sg. n.</span></div>
+  <div class="word-form">In this khaṇḍa: prātardanam</div>
+  <p class="word-meaning lang-en">of Pratardana — the Dīpikā: instituted by Pratardana, son of Divodāsa, and named after him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतर्दनाचा — दीपिका: दिवोदासाचा पुत्र प्रतर्दन याने स्थापित केलेला, आणि त्याच्याच नावाने ओळखला जाणारा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आन्तरम्</span>
+    <span class="word-iast">āntaram</span>
+  </div>
+  <div><span class="word-grammar">adjective, acc. sg. n.</span></div>
+  <div class="word-form">In this khaṇḍa: āntaram</div>
+  <p class="word-meaning lang-en">inner, interior — the Dīpikā: needing no external means</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आंतरिक, आतला — दीपिका: बाह्य साधनांची गरज नसलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्निहोत्रम्</span>
+    <span class="word-iast">agnihotram</span>
+  </div>
+  <div><span class="word-grammar">neut. noun, acc. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: agnihotram</div>
+  <p class="word-meaning lang-en">the Agnihotra, the (morning and evening) fire-offering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्निहोत्र, (सकाळ व संध्याकाळचा) अग्नीस अर्पण करण्याचा विधी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आचक्षते</span>
+    <span class="word-iast">ācakṣate</span>
+  </div>
+  <div><span class="word-grammar">verb (ā-√cakṣ), present ātmanepada, 3rd pl.</span></div>
+  <div class="word-form">In this khaṇḍa: ācakṣate</div>
+  <p class="word-meaning lang-en">they call, they name</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते म्हणतात, नाव देतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यावत्</span>
+    <span class="word-iast">yāvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable / correlative</span></div>
+  <div class="word-form">In this khaṇḍa: yāvad</div>
+  <p class="word-meaning lang-en">so long as, as long as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोपर्यंत, जितका वेळ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषः</span>
+    <span class="word-iast">puruṣaḥ</span>
+  </div>
+  <div><span class="word-grammar">masc. noun, nom. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: puruṣo</div>
+  <p class="word-meaning lang-en">a man, a person — the Dīpikā: an embodied living being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य, व्यक्ती — दीपिका: देहधारी जीव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाषते</span>
+    <span class="word-iast">bhāṣate</span>
+  </div>
+  <div><span class="word-grammar">verb (√bhāṣ), present ātmanepada, 3rd sg.</span></div>
+  <div class="word-form">In this khaṇḍa: bhāṣate</div>
+  <p class="word-meaning lang-en">speaks, is speaking</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बोलतो, बोलत असतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तावत्</span>
+    <span class="word-iast">tāvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable / correlative</span></div>
+  <div class="word-form">In this khaṇḍa: tāvad</div>
+  <p class="word-meaning lang-en">so long, during that time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोपर्यंत, त्या वेळेत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणितुम्</span>
+    <span class="word-iast">prāṇitum</span>
+  </div>
+  <div><span class="word-grammar">infinitive (pra-√an)</span></div>
+  <div class="word-form">In this khaṇḍa: prāṇituṃ</div>
+  <p class="word-meaning lang-en">to breathe</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्वास घेण्यास</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शक्नोति</span>
+    <span class="word-iast">śaknoti</span>
+  </div>
+  <div><span class="word-grammar">verb (√śak), present, 3rd sg.</span></div>
+  <div class="word-form">In this khaṇḍa: śaknoti</div>
+  <p class="word-meaning lang-en">is able, can</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शकतो, समर्थ असतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणम्</span>
+    <span class="word-iast">prāṇam</span>
+  </div>
+  <div><span class="word-grammar">masc. noun, acc. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: prāṇaṃ</div>
+  <p class="word-meaning lang-en">the breath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण, श्वास</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तदा</span>
+    <span class="word-iast">tadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this khaṇḍa: tadā</div>
+  <p class="word-meaning lang-en">then, at that time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा, त्या वेळी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचि</span>
+    <span class="word-iast">vāci</span>
+  </div>
+  <div><span class="word-grammar">fem. noun, loc. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: vāci</div>
+  <p class="word-meaning lang-en">in speech (as into a fire — the Dīpikā: speech, the more active, is the fire; breath the oblation)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीत (अग्नीत अर्पण केल्याप्रमाणे — दीपिका: वाणी, अधिक क्रियाशील, हा अग्नी आहे; श्वास ही आहुती)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जुहोति</span>
+    <span class="word-iast">juhoti</span>
+  </div>
+  <div><span class="word-grammar">verb (√hu), present, 3rd sg.</span></div>
+  <div class="word-form">In this khaṇḍa: juhoti</div>
+  <p class="word-meaning lang-en">offers (as an oblation)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण करतो (आहुती म्हणून)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणिति</span>
+    <span class="word-iast">prāṇiti</span>
+  </div>
+  <div><span class="word-grammar">verb (pra-√an), present, 3rd sg.</span></div>
+  <div class="word-form">In this khaṇḍa: prāṇiti</div>
+  <p class="word-meaning lang-en">breathes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्वास घेतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाषितुम्</span>
+    <span class="word-iast">bhāṣitum</span>
+  </div>
+  <div><span class="word-grammar">infinitive (√bhāṣ)</span></div>
+  <div class="word-form">In this khaṇḍa: bhāṣituṃ</div>
+  <p class="word-meaning lang-en">to speak</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बोलण्यास</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचम्</span>
+    <span class="word-iast">vācam</span>
+  </div>
+  <div><span class="word-grammar">fem. noun, acc. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: vācaṃ</div>
+  <p class="word-meaning lang-en">speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणे</span>
+    <span class="word-iast">prāṇe</span>
+  </div>
+  <div><span class="word-grammar">masc. noun, loc. sg.</span></div>
+  <div class="word-form">In this khaṇḍa: prāṇe</div>
+  <p class="word-meaning lang-en">in the breath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्वासात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एते</span>
+    <span class="word-iast">ete</span>
+  </div>
+  <div><span class="word-grammar">pronoun (etad), nom. dual f.</span></div>
+  <div class="word-form">In this khaṇḍa: ete</div>
+  <p class="word-meaning lang-en">these two (speech and breath)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे दोन (वाणी व श्वास)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनन्ते</span>
+    <span class="word-iast">anante</span>
+  </div>
+  <div><span class="word-grammar">adjective, nom. dual f.</span></div>
+  <div class="word-form">In this khaṇḍa: anante</div>
+  <p class="word-meaning lang-en">endless — the Dīpikā: resting on operations beyond counting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंत — दीपिका: मोजमापापलीकडच्या क्रियांवर अवलंबून असलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृते</span>
+    <span class="word-iast">amṛte</span>
+  </div>
+  <div><span class="word-grammar">adjective, nom. dual f.</span></div>
+  <div class="word-form">In this khaṇḍa: amṛte</div>
+  <p class="word-meaning lang-en">immortal — the Dīpikā: so called because they have immortality as their fruit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमर — दीपिका: अमरत्व हे फळ असल्याने असे म्हटलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आहुती</span>
+    <span class="word-iast">āhutī</span>
+  </div>
+  <div><span class="word-grammar">fem. noun, nom. dual</span></div>
+  <div class="word-form">In this khaṇḍa: āhutī</div>
+  <p class="word-meaning lang-en">the two oblations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन आहुती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जाग्रत्</span>
+    <span class="word-iast">jāgrat</span>
+  </div>
+  <div><span class="word-grammar">present participle (√jāgṛ), nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: jāgracca</div>
+  <p class="word-meaning lang-en">waking, while awake</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जागा असताना, जागेपणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वपन्</span>
+    <span class="word-iast">svapan</span>
+  </div>
+  <div><span class="word-grammar">present participle (√svap), nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: svapaṃśca</div>
+  <p class="word-meaning lang-en">sleeping, while asleep</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झोपलेला असताना, झोपेत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संततम्</span>
+    <span class="word-iast">saṃtatam</span>
+  </div>
+  <div><span class="word-grammar">adverb (acc. sg. n. of participle)</span></div>
+  <div class="word-form">In this khaṇḍa: saṃtataṃ</div>
+  <p class="word-meaning lang-en">continuously, without break — the Dīpikā: uninterrupted even by eating or clothing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतत, खंड न पडता — दीपिका: खाण्याने किंवा वस्त्रांनीही अखंडित</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याः</span>
+    <span class="word-iast">yāḥ</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun (yad), nom. pl. f.</span></div>
+  <div class="word-form">In this khaṇḍa: yā</div>
+  <p class="word-meaning lang-en">whatever (other)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या (इतर)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्याः</span>
+    <span class="word-iast">anyāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, nom. pl. f.</span></div>
+  <div class="word-form">In this khaṇḍa: anyā</div>
+  <p class="word-meaning lang-en">other</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आहुतयः</span>
+    <span class="word-iast">āhutayaḥ</span>
+  </div>
+  <div><span class="word-grammar">fem. noun, nom. pl.</span></div>
+  <div class="word-form">In this khaṇḍa: āhutayo</div>
+  <p class="word-meaning lang-en">oblations — the Dīpikā: offerings of substances such as milk and curds, ending in the pouring-out</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहुती — दीपिका: दूध, दही सारख्या पदार्थांची अर्पणे, ओतण्याने शेवट पावणारी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तवत्यः</span>
+    <span class="word-iast">antavatyaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, nom. pl. f.</span></div>
+  <div class="word-form">In this khaṇḍa: ntavatyas</div>
+  <p class="word-meaning lang-en">having an end, perishable — the Dīpikā: perishing both in themselves and in their fruit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेवट असलेल्या, नाशवंत — दीपिका: स्वतःही व फळातही नाश पावणाऱ्या</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ताः</span>
+    <span class="word-iast">tāḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun (tad), nom. pl. f.</span></div>
+  <div class="word-form">In this khaṇḍa: tāḥ</div>
+  <p class="word-meaning lang-en">those</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्ममय्यः</span>
+    <span class="word-iast">karmamayyaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, nom. pl. f.</span></div>
+  <div class="word-form">In this khaṇḍa: karmamayyo</div>
+  <p class="word-meaning lang-en">consisting of works — the Dīpikā: effected by bodily activity, hence artificial (kṛtaka)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मांनी बनलेल्या — दीपिका: शारीरिक क्रियेने सिद्ध झालेल्या, म्हणून कृत्रिम (कृतक)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this khaṇḍa: hi</div>
+  <p class="word-meaning lang-en">for, because</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण, म्हणून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवन्ति</span>
+    <span class="word-iast">bhavanti</span>
+  </div>
+  <div><span class="word-grammar">verb (√bhū), present, 3rd pl.</span></div>
+  <div class="word-form">In this khaṇḍa: bhavanti</div>
+  <p class="word-meaning lang-en">are, become</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहेत, होतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (tad), acc. sg. n.</span></div>
+  <div class="word-form">In this khaṇḍa: tad</div>
+  <p class="word-meaning lang-en">that — this (inner Agnihotra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते — हे (आंतरिक अग्निहोत्र)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्म</span>
+    <span class="word-iast">sma</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this khaṇḍa: sma</div>
+  <p class="word-meaning lang-en">of old, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राचीन काळी, खरोखर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्वे</span>
+    <span class="word-iast">pūrve</span>
+  </div>
+  <div><span class="word-grammar">adjective, nom. pl. m.</span></div>
+  <div class="word-form">In this khaṇḍa: pūrve</div>
+  <p class="word-meaning lang-en">the men of old, the ancients</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राचीन लोक, पूर्वीचे लोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्वांसः</span>
+    <span class="word-iast">vidvāṃsaḥ</span>
+  </div>
+  <div><span class="word-grammar">perfect participle (√vid), nom. pl. m.</span></div>
+  <div class="word-form">In this khaṇḍa: vidvāṃso</div>
+  <p class="word-meaning lang-en">the knowers — those who knew that breath is offered in speech and speech in breath, each as fire and oblation in turn (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाते — जे जाणत होते की श्वास वाणीत व वाणी श्वासात अर्पण केली जाते, प्रत्येक आळीपाळीने अग्नी व आहुती म्हणून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जुहवाम् चक्रुः</span>
+    <span class="word-iast">juhavām cakruḥ</span>
+  </div>
+  <div><span class="word-grammar">verb (√hu), periphrastic perfect, 3rd pl.</span></div>
+  <div class="word-form">In this khaṇḍa: juhavāñcakruḥ</div>
+  <p class="word-meaning lang-en">offered — the Dīpikā: knowing this, they did not perform the (outer) Agnihotra; they took to renunciation, the giving up of all attachment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण केले — दीपिका: हे जाणून त्यांनी (बाह्य) अग्निहोत्र केले नाही; त्यांनी सर्व आसक्तीच्या त्यागाचा, संन्यासाचा, स्वीकार केला</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Pratardana&#x27;s &#x27;restraint&#x27; (saṃyamana) is the inner Agnihotra: speech and breath are ceaselessly offered into each other. So long as a man speaks he cannot breathe — all that while he offers his breath into speech as into a fire; so long as he breathes he cannot speak — he offers his speech into the breath. These two oblations are endless and immortal, offered waking and sleeping without a moment&#x27;s break, unlike other oblations, of milk and curds and the like, which consist of works and therefore have an end. The ancients who knew this offered the ordinary Agnihotra no more — the Dīpikā understands their abandonment of it as renunciation (sannyāsa) itself, born of this knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रतर्दनाचा ‘संयमन’ हा आंतरिक अग्निहोत्र आहे: वाणी व श्वास एकमेकांत सतत अर्पण केले जातात. जोपर्यंत मनुष्य बोलतो तोपर्यंत तो श्वास घेऊ शकत नाही — त्या सर्व वेळात तो आपला श्वास अग्नीत अर्पण केल्याप्रमाणे वाणीत अर्पण करतो; जोपर्यंत तो श्वास घेतो तोपर्यंत तो बोलू शकत नाही — तो आपली वाणी श्वासात अर्पण करतो. या दोन आहुती अनंत व अमर आहेत, जागेपणी व झोपेत क्षणाचाही खंड न पडता अर्पण केल्या जातात — दूध, दही वगैरेंच्या इतर आहुतींसारख्या नव्हेत, ज्या कर्मांनी बनलेल्या असतात आणि म्हणून त्यांना शेवट असतो. हे जाणणाऱ्या प्राचीन लोकांनी सामान्य अग्निहोत्र आणखी अर्पण केले नाही — दीपिका त्यांचा तो त्याग म्हणजे या ज्ञानातूनच जन्मलेला संन्यासच असल्याचे समजते.</p></div>
+
+
+
+
+<div class="pagenav"><a href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Khaṇḍa 2.4</div></a><a class="next" href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Khaṇḍa 2.6</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kauṣītaki Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कौषीतकि उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaushitaki-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

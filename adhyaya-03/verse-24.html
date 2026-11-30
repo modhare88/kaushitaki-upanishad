@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kauṣītaki 3.2 — Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā: “स होवाच प्राणो ऽस्मि प्रज्ञात्मा । तं माम् आयुर् अमृतम् इत्युपास्व । आयुः प्राणः । प्राणो वा आयुः…” — English and Marathi translation, word-by-word analysis and commentary. Kauṣītaki Upaniṣad Study.">
+<title>Kauṣītaki 3.2 — Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Kauṣītaki Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Kauṣītaki</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Adhyāya 3 — Pratardana and Indra: Prāṇa as Prajñā</a><span>&rsaquo;</span>
+  <span class="here">Khaṇḍa 3.2</span>
+</div>
+<h1>Khaṇḍa 3.2</h1>
+<p class="meta">Adhyāya 3 &middot; तृतीयोऽध्यायः — प्रतर्दनश्चेन्द्रश्च &middot; Khaṇḍa 24 of 51</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 20 sentence(s) (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">स होवाच प्राणो ऽस्मि प्रज्ञात्मा । तं माम् आयुर् अमृतम् इत्युपास्व । आयुः प्राणः । प्राणो वा आयुः । यावद् ध्यस्मिन् शरीरे प्राणो भवति यावद् आयुः । प्राणेन ह्येवास्मिंल् लोके ऽमृतत्वम् आप्नोति । प्रज्ञया सत्यं संकल्पं । स यो माम् आयुर् अमृतम् इत्युपास्ते । सर्वम् आयुर् अस्मिल् लोक एति । आप्नोत्यमृतत्वम् अक्षितिं स्वर्गे लोके । तद् धैक आहुर् एकभूयं वै प्राणा गच्छन्तीति । न हि कश्चन शक्नुयात् सकृद् वाचा नाम प्रज्ञापयितुं चक्षुषा रूपं श्रोत्रेण शब्दं मनसा ध्यातुम् । एकभूयं वै प्राणा भूत्वैवैकैकम् एतानि सर्वाणि प्रज्ञापयन्तीति । वाचं वदन्तीं सर्वे प्राणा अनुवदन्ति । चक्षुः पश्यत् सर्वे प्राणा अनुपश्यन्ति । श्रोत्रं शृण्वत् सर्वे प्राणा अनुशृण्वन्ति । मनो ध्यायत् सर्वे प्राणा अनुध्यायन्ति । प्राणं प्राणन्तं सर्वे प्राणा अनुप्राणन्ति । एवम् उ हैतद् इति हेन्द्र उवाच । अस्ति त्वेव प्राणानां निःश्रेयसम् इति ॥</div>
+  <div class="verse-iast">sa hovāca prāṇo &#x27;smi prajñātmā | taṃ mām āyur amṛtam ityupāsva | āyuḥ prāṇaḥ | prāṇo vā āyuḥ | yāvad dhyasmin śarīre prāṇo bhavati yāvad āyuḥ | prāṇena hyevāsmiṁl loke &#x27;mṛtatvam āpnoti | prajñayā satyaṃ saṃkalpaṃ | sa yo mām āyur amṛtam ityupāste | sarvam āyur asmil loka eti | āpnotyamṛtatvam akṣitiṃ svarge loke | tad dhaika āhur ekabhūyaṃ vai prāṇā gacchantīti | na hi kaścana śaknuyāt sakṛd vācā nāma prajñāpayituṃ cakṣuṣā rūpaṃ śrotreṇa śabdaṃ manasā dhyātum | ekabhūyaṃ vai prāṇā bhūtvaivaikaikam etāni sarvāṇi prajñāpayantīti | vācaṃ vadantīṃ sarve prāṇā anuvadanti | cakṣuḥ paśyat sarve prāṇā anupaśyanti | śrotraṃ śṛṇvat sarve prāṇā anuśṛṇvanti | mano dhyāyat sarve prāṇā anudhyāyanti | prāṇaṃ prāṇantaṃ sarve prāṇā anuprāṇanti | evam u haitad iti hendra uvāca | asti tveva prāṇānāṃ niḥśreyasam iti ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सः ह उवाच — प्राणः अस्मि प्रज्ञात्मा । तं माम् आयुः अमृतम् इति उपास्व । आयुः प्राणः । प्राणः वा आयुः । यावत् हि अस्मिन् शरीरे प्राणः भवति यावत् आयुः । प्राणेन हि एव अस्मिन् लोके अमृतत्वम् आप्नोति । प्रज्ञया सत्यं सङ्कल्पम् । सः यः माम् आयुः अमृतम् इति उपास्ते । सर्वम् आयुः अस्मिन् लोके एति । आप्नोति अमृतत्वम् अक्षितिं स्वर्गे लोके । तत् ह एके आहुः एकभूयं वै प्राणाः गच्छन्ति इति । न हि कश्चन शक्नुयात् सकृत् वाचा नाम प्रज्ञापयितुं चक्षुषा रूपं श्रोत्रेण शब्दं मनसा ध्यातुम् । एकभूयं वै प्राणाः भूत्वा एव एकैकम् एतानि सर्वाणि प्रज्ञापयन्ति इति । वाचं वदन्तीं सर्वे प्राणाः अनुवदन्ति । चक्षुः पश्यत् सर्वे प्राणाः अनुपश्यन्ति । श्रोत्रं शृण्वत् सर्वे प्राणाः अनुशृण्वन्ति । मनः ध्यायत् सर्वे प्राणाः अनुध्यायन्ति । प्राणं प्राणन्तं सर्वे प्राणाः अनुप्राणन्ति । एवम् उ ह एतत् इति ह इन्द्रः उवाच । अस्ति तु एव प्राणानां निःश्रेयसम् इति ॥</div><div class="vig-iast">saḥ ha uvāca — prāṇaḥ asmi prajñātmā | taṃ mām āyuḥ amṛtam iti upāsva | āyuḥ prāṇaḥ | prāṇaḥ vā āyuḥ | yāvat hi asmin śarīre prāṇaḥ bhavati yāvat āyuḥ | prāṇena hi eva asmin loke amṛtatvam āpnoti | prajñayā satyaṃ saṃkalpam | saḥ yaḥ mām āyuḥ amṛtam iti upāste | sarvam āyuḥ asmin loke eti | āpnoti amṛtatvam akṣitiṃ svarge loke | tat ha eke āhuḥ ekabhūyaṃ vai prāṇāḥ gacchanti iti | na hi kaścana śaknuyāt sakṛt vācā nāma prajñāpayituṃ cakṣuṣā rūpaṃ śrotreṇa śabdaṃ manasā dhyātum | ekabhūyaṃ vai prāṇāḥ bhūtvā eva ekaikam etāni sarvāṇi prajñāpayanti iti | vācaṃ vadantīṃ sarve prāṇāḥ anuvadanti | cakṣuḥ paśyat sarve prāṇāḥ anupaśyanti | śrotraṃ śṛṇvat sarve prāṇāḥ anuśṛṇvanti | manaḥ dhyāyat sarve prāṇāḥ anudhyāyanti | prāṇaṃ prāṇantaṃ sarve prāṇāḥ anuprāṇanti | evam u ha etat iti ha indraḥ uvāca | asti tu eva prāṇānāṃ niḥśreyasam iti ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सः (इन्द्रः) ह उवाच — प्राणः प्रज्ञात्मा अस्मि । तं माम् आयुः अमृतम् इति उपास्व । आयुः प्राणः (अस्ति) । प्राणः वा आयुः (अस्ति) । यावत् हि अस्मिन् शरीरे प्राणः भवति, यावत् आयुः (भवति) । प्राणेन हि एव अस्मिन् लोके अमृतत्वम् आप्नोति । प्रज्ञया सत्यं सङ्कल्पं (च आप्नोति) । सः यः माम् आयुः अमृतम् इति उपास्ते, (सः) सर्वम् आयुः अस्मिन् लोके एति । स्वर्गे लोके अमृतत्वम् अक्षितिं (च) आप्नोति । तत् ह एके आहुः — प्राणाः वै एकभूयं गच्छन्ति इति । हि कश्चन सकृत् वाचा नाम, चक्षुषा रूपं, श्रोत्रेण शब्दं, मनसा ध्यातुं न शक्नुयात् । प्राणाः वै एकभूयं भूत्वा एव एतानि सर्वाणि एकैकं प्रज्ञापयन्ति इति । वाचं वदन्तीं (अनु) सर्वे प्राणाः अनुवदन्ति । चक्षुः पश्यत् (अनु) सर्वे प्राणाः अनुपश्यन्ति । श्रोत्रं शृण्वत् (अनु) सर्वे प्राणाः अनुशृण्वन्ति । मनः ध्यायत् (अनु) सर्वे प्राणाः अनुध्यायन्ति । प्राणं प्राणन्तं (अनु) सर्वे प्राणाः अनुप्राणन्ति । इन्द्रः ह उवाच — एवम् उ ह एतत् (अस्ति) । प्राणानां तु एव निःश्रेयसम् अस्ति इति ।</div><div class="vig-iast">saḥ (indraḥ) ha uvāca — prāṇaḥ prajñātmā asmi | taṃ mām āyuḥ amṛtam iti upāsva | āyuḥ prāṇaḥ (asti) | prāṇaḥ vā āyuḥ (asti) | yāvat hi asmin śarīre prāṇaḥ bhavati, yāvat āyuḥ (bhavati) | prāṇena hi eva asmin loke amṛtatvam āpnoti | prajñayā satyaṃ saṃkalpaṃ (ca āpnoti) | saḥ yaḥ mām āyuḥ amṛtam iti upāste, (saḥ) sarvam āyuḥ asmin loke eti | svarge loke amṛtatvam akṣitiṃ (ca) āpnoti | tat ha eke āhuḥ — prāṇāḥ vai ekabhūyaṃ gacchanti iti | hi kaścana sakṛt vācā nāma, cakṣuṣā rūpaṃ, śrotreṇa śabdaṃ, manasā dhyātuṃ na śaknuyāt | prāṇāḥ vai ekabhūyaṃ bhūtvā eva etāni sarvāṇi ekaikaṃ prajñāpayanti iti | vācaṃ vadantīṃ (anu) sarve prāṇāḥ anuvadanti | cakṣuḥ paśyat (anu) sarve prāṇāḥ anupaśyanti | śrotraṃ śṛṇvat (anu) sarve prāṇāḥ anuśṛṇvanti | manaḥ dhyāyat (anu) sarve prāṇāḥ anudhyāyanti | prāṇaṃ prāṇantaṃ (anu) sarve prāṇāḥ anuprāṇanti | indraḥ ha uvāca — evam u ha etat (asti) | prāṇānāṃ tu eva niḥśreyasam asti iti |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Indra said: &#x27;I am prāṇa, meditate on me as the conscious self (prajñātman), as life, as immortality. Life is prāṇa, prāṇa is life. Immortality is prāṇa, prāṇa is immortality. As long as prāṇa dwells in this body, so long surely there is life. By prāṇa he obtains immortality in the other world, by knowledge true conception. He who meditates on me as life and immortality, gains his full life in this world, and obtains in the Svarga world immortality and indestructibility.&#x27;</p><p>(Pratardana said): &#x27;Some maintain here, that the prāṇas become one, for (otherwise) no one could at the same time make known a name by speech, see a form with the eye, hear a sound with the ear, think a thought with the mind. After having become one, the prāṇas perceive all these together, one by one. While speech speaks, all prāṇas speak after it. While the eye sees, all prāṇas see after it. While the ear hears, all prāṇas hear after it. While the mind thinks, all prāṇas think after it. While the prāṇa breathes, all prāṇas breathe after it.&#x27;</p><p>&#x27;Thus it is indeed,&#x27; said Indra, &#x27;but nevertheless there is a pre-eminence among the prāṇas.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इन्द्र म्हणाला: ‘मी प्राण आहे; माझी चेतन आत्मा (प्रज्ञात्मा) म्हणून, आयुष्य म्हणून, अमृत म्हणून उपासना कर. आयुष्य म्हणजे प्राण, प्राण म्हणजे आयुष्य. अमृत म्हणजे प्राण, प्राण म्हणजे अमृत. जोपर्यंत प्राण या शरीरात राहतो, तोपर्यंतच निश्चित जीवन असते. प्राणाने तो परलोकात अमरत्व मिळवतो, प्रज्ञेने सत्य संकल्प मिळवतो. जो माझी आयुष्य व अमृत म्हणून उपासना करतो, तो या लोकात आपले पूर्ण आयुष्य प्राप्त करतो आणि स्वर्गलोकात अमरत्व व अक्षयत्व मिळवतो.’</p><p>(प्रतर्दन म्हणाला): ‘येथे काही जण असे म्हणतात की प्राण एक होतात, कारण (तसे नसते तर) कोणीही एकाच वेळी वाणीने नाव जाणवू, डोळ्याने रूप पाहू, कानाने शब्द ऐकू, मनाने विचार करू शकला नसता. एक झाल्यानंतर प्राण हे सर्व एकत्र, एकेक करून जाणतात. वाणी बोलत असताना सर्व प्राण तिच्या मागोमाग बोलतात. डोळा पाहत असताना सर्व प्राण तिच्या मागोमाग पाहतात. कान ऐकत असताना सर्व प्राण तिच्या मागोमाग ऐकतात. मन विचार करत असताना सर्व प्राण तिच्या मागोमाग विचार करतात. प्राण श्वास घेत असताना सर्व प्राण तिच्या मागोमाग श्वास घेतात.’</p><p>‘असेच आहे खरे,’ इन्द्र म्हणाला, ‘परंतु तरीही प्राणांमध्ये श्रेष्ठत्व आहे.’</p></div></div>
+</div>
+
+<h2>शङ्करानन्ददीपिका &middot; Śaṅkarānanda's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>एवं ब्रह्मज्ञानं स्तुत्वा आत्मनो ब्रह्मणः स्वरूपं विवक्तुः स ह इन्द्रः किल उवाच उक्तवान् — प्राणः प्राणशब्दाभिधेयः प्राणोपाधिको वास्मि भवामि प्रज्ञात्मा बुद्धिवृत्तिप्रतिफलितप्रज्ञानैकस्वभावः तं प्राणं प्रज्ञात्मस्वरूपं मामानन्दात्मानमिन्द्रम् आयुः सर्वप्राणिनां जीवनकारणं प्राणापानव्यतिरिक्तं प्राणापानयोराश्रयभूतम् अमृतं मरणशून्यं षड्भावविकारशून्यमित्यर्थः । इति प्राणः प्रज्ञात्मेन्द्रः आयुरमृतमस्मीत्यनेन रूपेण उपास्व यावदात्मसाक्षात्कारं विजातीयप्रत्ययशून्यं सजातीयप्रत्ययप्रवाहं कुरु ।</p><p>नन्वेकस्यैव भवत इन्द्रस्य प्राणः प्रज्ञात्मायुरमृतमिति गुणाः किमित्याशङ्क्याह — आयुरुक्तं यत् स प्राण उक्तः । नन्वायुषः प्राणत्वेऽपि न प्राणस्यायुष्ट्वं यथा सास्नाया गोत्वेऽपि न गोः सास्नावत्त्वमित्यत आह — प्राणो वा आयुः प्राण एवायुः न त्वङ्गाङ्गिगुणगुण्यादिभेदः । न त्वेतदायुष एव किन्त्वमृतत्वस्यापीत्याह — प्राणो वा अमृतम् अमृतमपि प्राण एव । प्राणस्यायुष्ट्वममृतत्वं चोपपादयति — यावत् यावन्तं कालं हि यस्माद् अस्मिन् प्रत्यक्षे शरीरे शीर्णावयवे कलेवरे प्राणो वसति तावदायुः तावन्तं कालं स्पष्टमन्यत् । इदानीममृतत्वमुपपादयति — प्राणेन ह्येव यस्मात् प्राणेनैव न तु शरीरेणापि अमुष्मिन् परोक्षे लोके स्वर्गादौ अमृतत्वं सुखं प्राप्नोति स्पष्टम् । ननु प्राणस्य क्रियाशक्तिर्भवतः किं प्रज्ञयेत्यत आह — प्रज्ञया ज्ञानशक्तिरूपेण सत्यं सत्यवचनं निष्प्रपञ्चं ब्रह्म वा सङ्कल्पम् इदं मे स्यादित्येवंरूपं मनसः प्रचारमधिगच्छतीति शेषः ।</p><p>एवं प्रज्ञादीनामुपयोगमुक्त्वा आयुरमृतत्वोपासनयोः फलमाह — स प्रसिद्ध उपासको यः यः कश्चिन्मम इन्द्रस्य प्राणात्मनोऽपृथग्भूतम् आयुरमृतमिति व्याख्यातम् उपास्ते स्पष्टम् य उपास्ते स इत्यन्वयः सर्वमायुरस्मिन् लोक एति निखिलं शतसंवत्सरमायुराप्नोति । आयुरुपासनस्य फलमुक्त्वा अमृतत्वोपासनस्य फलमाह — आप्नोत्यमृतत्वमक्षितिं स्वर्गे लोकेऽक्षयममृतत्वं स्पष्टमन्यत् । प्रतर्दनः प्राणशब्दं श्रुत्वा प्राणानामिन्द्रियाणामेकत्वं स्वयमवगतं प्रसङ्गात् पृच्छति — तत् तत्र प्राणानामनेकत्वे सति ह किल एके केचिद्विद्वांस आहुः कथयन्ति एकभूयं वै एकभावमेव प्राणा इन्द्रियाणि गच्छन्ति स्पष्टम् इत्यनेन प्रकारेण आहुरित्यन्वयः । प्राणानामेकभावे उपपत्तिं यां कथयन्ति तामाह — न हि कश्चन शक्नुयात् हि यस्मात् कोऽपि न शक्नुयात् सकृदेकवारं युगपदित्यर्थः वाचा नाम प्रज्ञापयितुं चक्षुषा रूपं श्रोत्रेण शब्दं वागिन्द्रियेण नाम वक्तुमिति शेषः प्रज्ञापयितुम् अवगमयितुम् अवगन्तुमिति यावत् एतच्चक्षुःश्रोत्राभ्यां सम्बध्यते स्पष्टमन्यत् मनसा ध्यातुं मनसा ध्यानं कर्तुमित्यनेन प्रकारेण एककाले व्यापाराभावेन एकभूयं वै प्राणाः व्याख्यातं पुनरभिधानं निगमनार्थम् । उक्तं हेतुं विवृणोति — एकैकं रूपरसादिकं सर्वाण्येव निखिलानि एकैकमेवेत्यनेन सम्बध्यते स्पष्टमन्यत् एतानि प्रज्ञापयन्ति प्रकर्षेण निष्पादयन्ति गमयन्ति च ।</p><p>एकैकमेव प्रज्ञापयन्तीत्युक्तम् अङ्गाङ्गिकयाह — वाचं वदन्तीं वागिन्द्रियं स्वव्यापारं कुर्वत् सर्वे प्राणा निखिलानीन्द्रियाणि राजानमिव वदन्तं सर्वं समागताः अनुवदन्ति पश्चाद्वदनोपलक्षितं स्वव्यापारं कुर्वन्ति अनुमोदन्ते वा न त्वेकहेलया व्यापारं कुर्वन्तीत्यर्थः । यथा वाचो व्यापारे इतरेषां स्वव्यापारादुपरमस्तथा चक्षुःश्रोत्रमनःप्राणानां स्वव्यापारेऽपीत्येतदाह पर्यायचतुष्टयेन — चक्षुः पश्यत् सर्वे प्राणा अनुपश्यन्ति श्रोत्रं शृण्वत् सर्वे प्राणा अनुशृण्वन्ति मनो ध्यायत् सर्वे प्राणा अनुध्यायन्ति प्राणं प्राणन्तं सर्वे प्राणा अनुप्राणन्ति स्पष्टम् अनेनानेकावधानानि एकस्मिन् काले सूच्यग्रेण शतपत्रसहस्रपत्रवेधनवत् स्पष्टविभिन्नकालानि व्याख्येयानि । इति प्रतर्दनप्रश्नपरिसमाप्त्यर्थः । प्रतर्दनप्रश्नस्यैवाङ्गीकारेणैवोत्तरमुक्तवानित्याह — एवम् इत्थमेव एकहेलया न सर्वे प्राणाः स्वस्वव्यापारवन्तः ह प्रसिद्धं सर्वजनीनानुभवेन एतदेकहेलया स्वेन्द्रियाणां स्वस्वव्यापाराकरणम् इति ह एवं किल इन्द्र उवाच स्पष्टम् । ननु सर्वेषां तवोपाधित्वे समाने कः पक्षपातस्तव प्राणोऽस्मीत्यभिमान इत्यत आह — अस्ति त्वेव तुशब्दः शङ्कानिराकरणार्थः प्राणो हि मम निःश्रेयसात्मन उपाधिर्निःश्रेयसरूपः प्रसिद्धं हि तस्य निःश्रेयसत्वं प्राणसंवादात् । न च तदा सीदति किन्त्वस्त्येव वर्तत एव न तु कदाचिन्न वर्तते । प्राणानां प्राणस्य पञ्चवृत्तीनां निःश्रेयसं शरीरधारणोत्थापनादिकं तदाश्रयश्च स्वर्गमोक्षादिकम् । इति निःश्रेयसवर्तमानत्वप्रतिज्ञापरिसमाप्त्यर्थः ॥ २ ॥</p><p>* सप्राणः प्राणो वा आयुः प्राणो वा अमृतं यावद्यस्मिन्निति टी. । † यो वामृतमित्युपास्त इति टी. । सर्वमायुरिति टी. । * ध्यातुमिति टी. । † एकैकं सर्वाण्येतानि प्रज्ञापयन्तीति टी. ।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Having thus praised the knowledge of Brahman, he — Indra — desiring to declare the nature of the Self, of Brahman, indeed said: &quot;I am prāṇa&quot; — I am (asmi — I am) the one denoted by the word prāṇa, who has prāṇa as a limiting adjunct, the prajñātman, whose sole nature is the consciousness reflected in the modifications of the buddhi. That prāṇa, whose nature is the prajñā-self — me, Indra, the Self of bliss — [worship as] life (āyuḥ — the cause of the living of all living beings, distinct from prāṇa and apāna and the substrate of prāṇa and apāna) and as the immortal (amṛtam — free from death, that is, free from the six transformations of existence). Thus — in this form, &quot;prāṇa, the prajñā-self, Indra, is life and the immortal&quot; — worship (upāsva — carry on a stream of similar cognitions, devoid of dissimilar cognitions, until the realisation of the Self).</p><p>But why are prāṇa, prajñātman, life, immortality qualities of you, Indra, who are one? — raising this doubt, he says: &quot;Life is prāṇa&quot; — what was spoken of as life, that is prāṇa. But although life is prāṇa, prāṇa [might] not be life — as, although the dewlap belongs to the cow, the cow is not [essentially] a possessor of a dewlap — to meet this he says: &quot;Prāṇa, indeed, is life&quot; — prāṇa alone is life; there is no distinction here of subordinate and principal, of quality and qualified, and so on. And this holds not of life alone but of immortality too; hence he says: &quot;Prāṇa, indeed, is the immortal&quot; — the immortal, too, is prāṇa alone. He establishes that prāṇa is both life and immortality: &quot;As long as&quot; — for as long a time as (hi — because) prāṇa dwells in this body, directly perceived (śarīre — in the frame whose limbs decay, the corpse-like body) — &quot;so long is there life&quot; — for so long a time; the rest is clear. Now he establishes immortality: &quot;By prāṇa indeed&quot; — because by prāṇa alone, and not also by the body, one attains immortality (amṛtatvam — bliss) in that other (amuṣmin — imperceptible) world, heaven and so forth; clear. But if prāṇa is your power of action, what is prajñā for? To this he says: &quot;By prajñā&quot; — by prajñā as the form of the power of knowledge — one attains (adhigacchati — the remainder is to be supplied) truth (satyam — true speech, or Brahman free from plurality) and resolve (saṅkalpam — the movement of the mind in the form &quot;let this be mine&quot;).</p><p>Having thus stated the use of prajñā and the rest, he states the fruit of the meditations on life and on immortality: &quot;He&quot; — the well-known worshipper, whoever he may be — who worships (upāste — clear) that which is not separate from me, Indra, the prāṇa-self — [namely] &quot;life-and-immortality,&quot; as explained — the construction is &quot;who worships, he&quot; — &quot;attains his whole life in this world&quot; — obtains the entire life-span of a hundred years. Having stated the fruit of the meditation on life, he states the fruit of the meditation on immortality: &quot;He attains immortality, imperishability (akṣitim), in the world of heaven&quot; — imperishable immortality in heaven; the rest is clear. Pratardana, having heard the word prāṇa, asks — incidentally — concerning the oneness of the prāṇas, the senses, which he had himself understood: &quot;That&quot; — in that connection, the prāṇas being many — &quot;some&quot; (eke — certain learned men) indeed &quot;say&quot; (āhuḥ — relate): &quot;The prāṇas go to unity&quot; (ekabhūyam — to a single state) — the prāṇas, the senses, go to unity; clear — &quot;thus&quot; they say; such is the construction. He states the reasoning by which they assert the unity of the prāṇas: &quot;For no one could&quot; — for (hi) no one could (śaknuyāt) at once (sakṛt — at one time, that is, simultaneously) — [supply: to utter] a name by speech, [to perceive] a form by the eye, a sound by the ear — to utter a name by the organ of speech; &quot;to make known&quot; (prajñāpayitum — to cause to be known, that is, to know) — this is connected with the eye and the ear; the rest is clear — &quot;nor think with the mind&quot; (manasā dhyātum — to perform thinking with the mind) — in this manner, because there is no functioning at a single time, &quot;the prāṇas go to unity&quot; — the restatement of what has been explained serves as a conclusion. He unfolds the reason stated: &quot;Each single one&quot; — each single thing, form, taste and so on — &quot;all of them, indeed&quot; — all of them, [this phrase] being connected with &quot;each single one alone&quot;; the rest is clear — &quot;these make known&quot; (prajñāpayanti — they accomplish, they cause to be known, eminently).</p><p>&quot;This has been said, that they make known each single one alone&quot; — [he now states it] with the relation of principal and subordinate: &quot;Speech speaking&quot; — while the organ of speech performs its own function, all the prāṇas (sarve prāṇāḥ — all the senses), like [attendants] assembled round a king as he speaks, speak after it (anuvadanti — they perform their own function, characterised by speaking after, or they assent; the sense is that they do not all function at one swoop). As, when speech functions, the others rest from their own functions, so too is it when the eye, the ear, the mind and prāṇa perform their own functions — this he states in the fourfold alternation: &quot;The eye seeing, all the prāṇas see after it; the ear hearing, all the prāṇas hear after it; the mind thinking, all the prāṇas think after it; prāṇa breathing, all the prāṇas breathe after it&quot; — clear. By this it is to be understood that the several attentions take place at clearly distinct times, like the piercing of a hundred petals and of a thousand petals with the point of a needle. Iti — to mark the conclusion of Pratardana&#x27;s question. He states that the answer was given precisely by accepting Pratardana&#x27;s question: &quot;Thus indeed&quot; (evam — in just this way) — not all the prāṇas exercise their own functions at one swoop; ha — this fact, that one&#x27;s own senses do not exercise their own functions at one swoop, is well known from the experience of all people; &quot;thus indeed&quot; (iti ha) Indra said — clear. But if all [the senses] are equally your limiting adjuncts, what is this partiality, your conceit &quot;I am prāṇa&quot;? To this he says: &quot;But there is&quot; — the word tu serves to dispel the doubt — prāṇa indeed [is my adjunct in a special sense]; for prāṇa is the limiting adjunct of me, whose essence is the highest good (niḥśreyasa), and is itself of the nature of the highest good; and its character as the highest good is well known from the dialogue of the prāṇas. &quot;And it does not fail at that time&quot; — rather, it simply is, always; it never fails to be. The highest good of the prāṇas — of prāṇa together with its five functions — is the upholding and raising up of the body and the like; and what rests upon it is heaven, release, and the like. Iti — to mark the conclusion of the assertion that the highest good is ever present. || 2 ||</p><p>* &quot;saprāṇaḥ prāṇo vā āyuḥ prāṇo vā amṛtaṃ yāvad yasmin&quot; — so Ṭī. † &quot;yo vāmṛtam ity upāsta&quot; — so Ṭī. &quot;sarvam āyuḥ&quot; — so Ṭī. * &quot;dhyātum&quot; — so Ṭī. † &quot;ekaikaṃ sarvāṇy etāni prajñāpayanti&quot; — so Ṭī.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा प्रकारे ब्रह्मज्ञानाची प्रशंसा करून, तो — इन्द्र — आत्म्याचे, ब्रह्माचे स्वरूप जाहीर करण्याची इच्छा धरून खरोखर म्हणाला: ‘मी प्राण आहे’ — मी आहे (अस्मि — मी आहे) तो, प्राणशब्दाने वाच्य असलेला, प्राण ज्याची उपाधी आहे असा, बुद्धीच्या वृत्तींमध्ये प्रतिबिंबित झालेली चेतनाच ज्याचे एकमात्र स्वरूप आहे असा प्रज्ञात्मा. प्रज्ञात्मस्वरूप असलेला तो प्राण — आनन्दस्वरूप आत्मा असलेला मी, इन्द्र — याची आयुष्य (आयुः — सर्व जीवांच्या जीवनाचे कारण, प्राण व अपान यांहून वेगळा आणि प्राण-अपानांचा आधार) म्हणून व अमृत (अमृतम् — मृत्यूपासून मुक्त, म्हणजे अस्तित्वाच्या सहा विकारांपासून मुक्त) म्हणून (उपासना कर). अशा प्रकारे — ‘प्राण, प्रज्ञात्मा, इन्द्र हाच आयुष्य व अमृत आहे’ या रूपाने — उपासना कर (उपास्व — आत्मसाक्षात्कार होईपर्यंत विजातीय प्रत्ययरहित सजातीय प्रत्ययांचा प्रवाह चालू ठेव).</p><p>परंतु एकच असलेल्या तुझ्यामध्ये, इन्द्रा, प्राण, प्रज्ञात्मा, आयुष्य, अमरत्व हे गुण कसे? — ही शंका उपस्थित करून तो म्हणतो: ‘आयुष्य म्हणजे प्राण’ — आयुष्य म्हणून जे सांगितले ते प्राणच. परंतु आयुष्य प्राण असले तरी प्राण आयुष्य नसूही शकेल — जसे गळकंबळ गायीचे असले तरी गाय मुळातच गळकंबळधारक नसते — हे दूर करण्यासाठी तो म्हणतो: ‘प्राणच खरोखर आयुष्य आहे’ — प्राणच आयुष्य आहे; येथे गौण व मुख्य, गुण व गुणी असा भेद नाही. आणि हे केवळ आयुष्यापुरते नव्हे, तर अमरत्वाबाबतही खरे; म्हणून तो म्हणतो: ‘प्राणच खरोखर अमृत आहे’ — अमृतही प्राणच. प्राण हा आयुष्य व अमरत्व दोन्ही आहे हे तो सिद्ध करतो: ‘जोपर्यंत’ — जितका काळ (हि — कारण) प्राण प्रत्यक्ष दिसणाऱ्या या शरीरात (शरीरे — ज्याची अंगे झिजतात अशा, शवासारख्या देहात) राहतो — ‘तोपर्यंत जीवन असते’ — तितका काळ; बाकी स्पष्ट. आता तो अमरत्व सिद्ध करतो: ‘प्राणानेच खरोखर’ — कारण केवळ प्राणानेच, शरीरानेही नव्हे, त्या परच्या (अमुष्मिन् — अप्रत्यक्ष) लोकात, स्वर्ग इत्यादींत, अमरत्व (अमृतत्वम् — आनन्द) प्राप्त होते; स्पष्ट. परंतु प्राण ही तुझी क्रियाशक्ती असेल तर प्रज्ञा कशासाठी? यावर तो म्हणतो: ‘प्रज्ञेने’ — ज्ञानशक्तीचे रूप असलेल्या प्रज्ञेने — सत्य (सत्यम् — सत्य वाणी, किंवा बहुत्वापासून मुक्त ब्रह्म) व संकल्प (सङ्कल्पम् — ‘हे माझे व्हावे’ या रूपाची मनाची वृत्ती) प्राप्त होते (अधिगच्छति — पुढील भाग अध्याहृत करावा).</p><p>अशा प्रकारे प्रज्ञा इत्यादींचा उपयोग सांगून, तो आयुष्य व अमरत्व यांच्या उपासनांचे फळ सांगतो: ‘तो’ — प्रसिद्ध उपासक, कोणीही असो — जो प्राणात्मा असलेल्या माझ्याहून, इन्द्राहून, अभिन्न असलेल्या — म्हणजे विशद केल्याप्रमाणे ‘आयुष्य-व-अमृत’ याची — उपासना करतो (उपास्ते — स्पष्ट), ‘जो उपासना करतो, तो’ असा अन्वय — ‘या लोकात आपले संपूर्ण आयुष्य प्राप्त करतो’ — शंभर वर्षांचा संपूर्ण जीवनकाळ मिळवतो. आयुष्याच्या उपासनेचे फळ सांगून तो अमरत्वाच्या उपासनेचे फळ सांगतो: ‘तो स्वर्गलोकात अमरत्व, अक्षयत्व (अक्षितिम्) मिळवतो’ — स्वर्गात अविनाशी अमरत्व; बाकी स्पष्ट. प्राण हा शब्द ऐकल्यावर, स्वतःला समजलेल्या प्राणांच्या — इन्द्रियांच्या — ऐक्याविषयी प्रतर्दन प्रसंगानुरूप विचारतो: ‘ते’ — त्या संदर्भात, प्राण अनेक असताना — ‘काही’ (एके — काही विद्वान) खरोखर ‘म्हणतात’ (आहुः — सांगतात): ‘प्राण ऐक्याला जातात’ (एकभूयम् — एकाच अवस्थेला) — प्राण, इन्द्रिये, ऐक्याला जातात; स्पष्ट — ‘असे’ ते म्हणतात; असा अन्वय. प्राणांचे ऐक्य ते ज्या युक्तिवादाने प्रतिपादतात तो तो सांगतो: ‘कारण कोणीही शकणार नाही’ — कारण (हि) कोणीही एकाच वेळी (सकृत् — एकाच क्षणी, म्हणजे एकदम) वाणीने नाव (उच्चारणे), डोळ्याने रूप, कानाने शब्द (जाणणे) शकणार नाही (शक्नुयात्) — वागिन्द्रियाने नाव उच्चारणे; ‘जाणवणे’ (प्रज्ञापयितुम् — जाणवून देणे, म्हणजे जाणणे) — हे डोळा व कान यांच्याशी संबंधित; बाकी स्पष्ट — ‘वा मनाने विचार करणे’ (मनसा ध्यातुम् — मनाने चिंतन करणे) — अशा प्रकारे, एकाच वेळी कार्य होत नसल्यामुळे, ‘प्राण ऐक्याला जातात’ — विशद केलेल्याची पुनरुक्ती उपसंहारासाठी आहे. सांगितलेला युक्तिवाद तो उलगडतो: ‘एकेक’ — रूप, रस इत्यादी प्रत्येक एकेक गोष्ट — ‘सर्व खरोखर’ — सर्व, (हा शब्दसमूह) ‘एकेकच’ याच्याशी संबंधित असून; बाकी स्पष्ट — ‘हे जाणवतात’ (प्रज्ञापयन्ति — ते साधतात, उत्कृष्टपणे जाणवून देतात).</p><p>‘ते एकेकच जाणवतात असे सांगितले गेले’ — (आता तो ते) मुख्य व गौण यांच्या संबंधासह सांगतो: ‘वाणी बोलत असताना’ — वागिन्द्रिय आपले कार्य करत असताना, सर्व प्राण (सर्वे प्राणाः — सर्व इन्द्रिये), राजा बोलत असताना त्याच्याभोवती जमलेल्या (सेवकां)प्रमाणे, तिच्या मागोमाग बोलतात (अनुवदन्ति — मागोमाग बोलणे या स्वरूपाचे आपापले कार्य करतात, किंवा अनुमोदन देतात; अर्थ असा की ते सर्व एकदम कार्य करत नाहीत). जसे वाणी कार्य करत असताना बाकीची आपापल्या कार्यापासून थांबतात, तसेच डोळा, कान, मन व प्राण आपापले कार्य करत असतानाही होते — हे तो चार पर्यायांनी सांगतो: ‘डोळा पाहत असताना सर्व प्राण तिच्या मागोमाग पाहतात; कान ऐकत असताना सर्व प्राण तिच्या मागोमाग ऐकतात; मन विचार करत असताना सर्व प्राण तिच्या मागोमाग विचार करतात; प्राण श्वास घेत असताना सर्व प्राण तिच्या मागोमाग श्वास घेतात’ — स्पष्ट. यावरून असे समजावे की विविध अवधाने स्पष्टपणे वेगवेगळ्या वेळी होतात, जसे सुईच्या टोकाने शंभर पाकळ्या व हजार पाकळ्या भेदणे. ‘इति’ — प्रतर्दनाच्या प्रश्नाचा समारोप दर्शवण्यासाठी. प्रतर्दनाचा प्रश्न स्वीकारूनच उत्तर दिले गेले हे तो सांगतो: ‘असेच खरोखर’ (एवम् — अगदी अशाच प्रकारे) — सर्व प्राण एकदम आपापले कार्य करत नाहीत; ह — आपली इन्द्रिये एकदम आपापले कार्य करत नाहीत ही वस्तुस्थिती सर्व लोकांच्या अनुभवावरून प्रसिद्ध आहे; ‘असेच खरोखर’ (इति ह) इन्द्र म्हणाला — स्पष्ट. परंतु सर्व (इन्द्रिये) तुझ्या उपाधी सारख्याच असतील, तर ‘मी प्राण आहे’ हा तुझा अभिमान, हा पक्षपात कशासाठी? यावर तो म्हणतो: ‘परंतु आहे’ — ‘तु’ शब्द शंका दूर करण्यासाठी आहे — प्राणच खरोखर (विशेष अर्थाने माझी उपाधी आहे); कारण ज्याचे सार परम कल्याण (निःश्रेयस) आहे अशा माझी उपाधी प्राण आहे, आणि तो स्वतःही परम कल्याणस्वरूप आहे; आणि त्याचे परमकल्याणत्व प्राणसंवादावरून प्रसिद्ध आहे. ‘आणि त्या वेळी ते चुकत नाही’ — उलट ते नेहमी असतेच; ते असण्यात कधीच खंड पडत नाही. प्राणांचे — आपल्या पाच वृत्तींसह प्राणाचे — परम कल्याण म्हणजे शरीराचे धारण व उत्थान इत्यादी; आणि त्यावर आधारलेले म्हणजे स्वर्ग, मोक्ष इत्यादी. ‘इति’ — परम कल्याण नित्य विद्यमान आहे या प्रतिपादनाचा समारोप दर्शवण्यासाठी. ॥ २ ॥</p><p>* “saprāṇaḥ prāṇo vā āyuḥ prāṇo vā amṛtaṃ yāvad yasmin” — असा टीकेचा पाठ. † “yo vāmṛtam ity upāsta” — असा टीकेचा पाठ. “sarvam āyuḥ” — असा टीकेचा पाठ. * “dhyātum” — असा टीकेचा पाठ. † “ekaikaṃ sarvāṇy etāni prajñāpayanti” — असा टीकेचा पाठ.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: स</div>
+  <p class="word-meaning lang-en">he — Indra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो — इन्द्र</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उवाच</span>
+    <span class="word-iast">uvāca</span>
+  </div>
+  <div><span class="word-grammar">verb, perfect 3rd person singular (√vac)</span></div>
+  <div class="word-form">In this khaṇḍa: उवाच</div>
+  <p class="word-meaning lang-en">he said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो म्हणाला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणः</span>
+    <span class="word-iast">prāṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्राणो</div>
+  <p class="word-meaning lang-en">prāṇa, the vital breath (Dīpikā: the life-force that supports prāṇa and apāna themselves)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण, जीवनशक्तिरूपी श्वास (दीपिका: प्राण व अपान यांनाही आधार देणारी जीवनशक्ती)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, present 1st person singular (√as)</span></div>
+  <div class="word-form">In this khaṇḍa: ऽस्मि</div>
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञात्मा</span>
+    <span class="word-iast">prajñātmā</span>
+  </div>
+  <div><span class="word-grammar">nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्रज्ञात्मा</div>
+  <p class="word-meaning lang-en">the conscious Self (Dīpikā: whose very nature is consciousness reflected in the intellect&#x27;s modifications)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेतन आत्मा (दीपिका: बुद्धीच्या वृत्तींमध्ये प्रतिबिंबित झालेली चेतनाच ज्याचे स्वरूप आहे तो)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तम्</span>
+    <span class="word-iast">tam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: तं</div>
+  <p class="word-meaning lang-en">that — him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो — त्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माम्</span>
+    <span class="word-iast">mām</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular</span></div>
+  <div class="word-form">In this khaṇḍa: माम्</div>
+  <p class="word-meaning lang-en">me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आयुः</span>
+    <span class="word-iast">āyuḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: आयुर्</div>
+  <p class="word-meaning lang-en">life, life-span (Dīpikā: the cause of life in all beings)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आयुष्य, जीवनकाळ (दीपिका: सर्व प्राण्यांच्या जीवनाचे कारण)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतम्</span>
+    <span class="word-iast">amṛtam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: अमृतम्</div>
+  <p class="word-meaning lang-en">immortality, the deathless (Dīpikā: free of death and of the six transformations of being)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत, मृत्युरहित (दीपिका: मृत्यूपासून व अस्तित्वाच्या सहा विकारांपासून मुक्त)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपास्व</span>
+    <span class="word-iast">upāsva</span>
+  </div>
+  <div><span class="word-grammar">verb, imperative 2nd person singular Ātmanepada (upa-√ās)</span></div>
+  <div class="word-form">In this khaṇḍa: उपास्व</div>
+  <p class="word-meaning lang-en">meditate on, worship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपासना कर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यावत्</span>
+    <span class="word-iast">yāvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this khaṇḍa: यावद्</div>
+  <p class="word-meaning lang-en">as long as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोपर्यंत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this khaṇḍa: हि</div>
+  <p class="word-meaning lang-en">for, since</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण, म्हणून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मिन्</span>
+    <span class="word-iast">asmin</span>
+  </div>
+  <div><span class="word-grammar">pronoun, locative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: अस्मिन्</div>
+  <p class="word-meaning lang-en">in this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या (मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीरे</span>
+    <span class="word-iast">śarīre</span>
+  </div>
+  <div><span class="word-grammar">locative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: शरीरे</div>
+  <p class="word-meaning lang-en">in the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast">bhavati</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person singular (√bhū)</span></div>
+  <div class="word-form">In this khaṇḍa: भवति</div>
+  <p class="word-meaning lang-en">is, dwells</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असतो, राहतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणेन</span>
+    <span class="word-iast">prāṇena</span>
+  </div>
+  <div><span class="word-grammar">instrumental singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्राणेन</div>
+  <p class="word-meaning lang-en">by prāṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणाने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोके</span>
+    <span class="word-iast">loke</span>
+  </div>
+  <div><span class="word-grammar">locative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: लोके</div>
+  <p class="word-meaning lang-en">in the world (Dīpikā glosses: in the other, unseen world — heaven)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकात (दीपिकेचा अर्थ: परच्या, अदृश्य लोकात — स्वर्गात)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतत्वम्</span>
+    <span class="word-iast">amṛtatvam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: अमृतत्वम्</div>
+  <p class="word-meaning lang-en">immortality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमरत्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आप्नोति</span>
+    <span class="word-iast">āpnoti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person singular (√āp)</span></div>
+  <div class="word-form">In this khaṇḍa: आप्नोति</div>
+  <p class="word-meaning lang-en">he obtains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मिळवतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञया</span>
+    <span class="word-iast">prajñayā</span>
+  </div>
+  <div><span class="word-grammar">instrumental singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: प्रज्ञया</div>
+  <p class="word-meaning lang-en">by prajñā, the cognitive power, knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रज्ञेने, ज्ञानशक्तीने, ज्ञानाने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यम्</span>
+    <span class="word-iast">satyam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: सत्यं</div>
+  <p class="word-meaning lang-en">truth, true conception (Dīpikā: true speech, or the unpropped Brahman)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य, सत्य संकल्प (दीपिका: सत्य वाणी, किंवा निराधार ब्रह्म)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सङ्कल्पम्</span>
+    <span class="word-iast">saṃkalpam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: सङ्कल्पं</div>
+  <p class="word-meaning lang-en">resolve, conception (Dīpikā: the mind&#x27;s movement, &#x27;may this be mine&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संकल्प, कल्पना (दीपिका: मनाची ‘हे माझे व्हावे’ अशी वृत्ती)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: यो</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपास्ते</span>
+    <span class="word-iast">upāste</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person singular Ātmanepada (upa-√ās)</span></div>
+  <div class="word-form">In this khaṇḍa: उपास्ते</div>
+  <p class="word-meaning lang-en">meditates on</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपासना करतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वम्</span>
+    <span class="word-iast">sarvam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: सर्वम्</div>
+  <p class="word-meaning lang-en">the whole, all (of his life)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण, सर्व (त्याचे आयुष्य)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एति</span>
+    <span class="word-iast">eti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person singular (√i)</span></div>
+  <div class="word-form">In this khaṇḍa: एति</div>
+  <p class="word-meaning lang-en">he goes through, lives out</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जगतो, पूर्ण करतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षितिम्</span>
+    <span class="word-iast">akṣitim</span>
+  </div>
+  <div><span class="word-grammar">accusative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: अक्षितिं</div>
+  <p class="word-meaning lang-en">indestructibility, imperishableness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षयत्व, अविनाशित्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वर्गे</span>
+    <span class="word-iast">svarge</span>
+  </div>
+  <div><span class="word-grammar">locative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: स्वर्गे</div>
+  <p class="word-meaning lang-en">in heaven (Svarga)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गात (स्वर्गलोकात)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable / pronoun stem</span></div>
+  <div class="word-form">In this khaṇḍa: तद्</div>
+  <p class="word-meaning lang-en">then — on this point</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा — या बाबतीत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एके</span>
+    <span class="word-iast">eke</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative plural masculine</span></div>
+  <div class="word-form">In this khaṇḍa: एके</div>
+  <p class="word-meaning lang-en">some (teachers)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काही (आचार्य)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आहुः</span>
+    <span class="word-iast">āhuḥ</span>
+  </div>
+  <div><span class="word-grammar">verb, perfect 3rd person plural (√brū)</span></div>
+  <div class="word-form">In this khaṇḍa: आहुर्</div>
+  <p class="word-meaning lang-en">they say, maintain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते म्हणतात, प्रतिपादतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकभूयम्</span>
+    <span class="word-iast">ekabhūyam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: एकभूयं</div>
+  <p class="word-meaning lang-en">becoming one, unity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक होणे, ऐक्य</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणाः</span>
+    <span class="word-iast">prāṇāḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative plural masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्राणा</div>
+  <p class="word-meaning lang-en">the prāṇas — the senses and vital powers (Dīpikā: the indriyas)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण — इन्द्रिये व प्राणशक्ती (दीपिका: इन्द्रिये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गच्छन्ति</span>
+    <span class="word-iast">gacchanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural (√gam)</span></div>
+  <div class="word-form">In this khaṇḍa: गच्छन्ति</div>
+  <p class="word-meaning lang-en">they go to, attain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पोहोचतात, प्राप्त होतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कश्चन</span>
+    <span class="word-iast">kaścana</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: कश्चन</div>
+  <p class="word-meaning lang-en">anyone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीही</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शक्नुयात्</span>
+    <span class="word-iast">śaknuyāt</span>
+  </div>
+  <div><span class="word-grammar">verb, optative 3rd person singular (√śak)</span></div>
+  <div class="word-form">In this khaṇḍa: शक्नुयात्</div>
+  <p class="word-meaning lang-en">could, would be able</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शकेल, समर्थ होईल</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकृत्</span>
+    <span class="word-iast">sakṛt</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this khaṇḍa: सकृद्</div>
+  <p class="word-meaning lang-en">at once, simultaneously</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकाच वेळी, एकदम</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचा</span>
+    <span class="word-iast">vācā</span>
+  </div>
+  <div><span class="word-grammar">instrumental singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: वाचा</div>
+  <p class="word-meaning lang-en">by speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाम</span>
+    <span class="word-iast">nāma</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: नाम</div>
+  <p class="word-meaning lang-en">a name</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञापयितुम्</span>
+    <span class="word-iast">prajñāpayitum</span>
+  </div>
+  <div><span class="word-grammar">infinitive, causal (pra-√jñā)</span></div>
+  <div class="word-form">In this khaṇḍa: प्रज्ञापयितुं</div>
+  <p class="word-meaning lang-en">to make known, to cognise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणवणे, जाणणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्षुषा</span>
+    <span class="word-iast">cakṣuṣā</span>
+  </div>
+  <div><span class="word-grammar">instrumental singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: चक्षुषा</div>
+  <p class="word-meaning lang-en">by the eye</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळ्याने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रूपम्</span>
+    <span class="word-iast">rūpam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: रूपं</div>
+  <p class="word-meaning lang-en">a form, a colour</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रूप, वर्ण</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रोत्रेण</span>
+    <span class="word-iast">śrotreṇa</span>
+  </div>
+  <div><span class="word-grammar">instrumental singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: श्रोत्रेण</div>
+  <p class="word-meaning lang-en">by the ear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कानाने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शब्दम्</span>
+    <span class="word-iast">śabdam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: शब्दं</div>
+  <p class="word-meaning lang-en">a sound</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शब्द, ध्वनी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनसा</span>
+    <span class="word-iast">manasā</span>
+  </div>
+  <div><span class="word-grammar">instrumental singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: मनसा</div>
+  <p class="word-meaning lang-en">by the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्यातुम्</span>
+    <span class="word-iast">dhyātum</span>
+  </div>
+  <div><span class="word-grammar">infinitive (√dhyā)</span></div>
+  <div class="word-form">In this khaṇḍa: ध्यातुं</div>
+  <p class="word-meaning lang-en">to think, to meditate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार करणे, चिंतन करणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत्वा</span>
+    <span class="word-iast">bhūtvā</span>
+  </div>
+  <div><span class="word-grammar">absolutive (√bhū)</span></div>
+  <div class="word-form">In this khaṇḍa: भूत्वा</div>
+  <p class="word-meaning lang-en">having become</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाल्यानंतर, होऊन</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकैकम्</span>
+    <span class="word-iast">ekaikam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: एकैकम्</div>
+  <p class="word-meaning lang-en">one by one, each singly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकेक, प्रत्येकी वेगळे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतानि</span>
+    <span class="word-iast">etāni</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative plural neuter</span></div>
+  <div class="word-form">In this khaṇḍa: एतानि</div>
+  <p class="word-meaning lang-en">these (objects)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे (विषय)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वाणि</span>
+    <span class="word-iast">sarvāṇi</span>
+  </div>
+  <div><span class="word-grammar">accusative plural neuter</span></div>
+  <div class="word-form">In this khaṇḍa: सर्वाणि</div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञापयन्ति</span>
+    <span class="word-iast">prajñāpayanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural, causal (pra-√jñā)</span></div>
+  <div class="word-form">In this khaṇḍa: प्रज्ञापयन्ति</div>
+  <p class="word-meaning lang-en">they make known, they perceive</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते जाणवतात, जाणतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचम्</span>
+    <span class="word-iast">vācam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: वाचं</div>
+  <p class="word-meaning lang-en">speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वदन्तीम्</span>
+    <span class="word-iast">vadantīm</span>
+  </div>
+  <div><span class="word-grammar">present participle (√vad), accusative singular feminine</span></div>
+  <div class="word-form">In this khaṇḍa: वदन्तीं</div>
+  <p class="word-meaning lang-en">speaking</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बोलत असलेली</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुवदन्ति</span>
+    <span class="word-iast">anuvadanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural (anu-√vad)</span></div>
+  <div class="word-form">In this khaṇḍa: अनुवदन्ति</div>
+  <p class="word-meaning lang-en">they speak after (it), follow it in its work (Dīpikā: they do their own work after it, or assent)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते तिच्या मागोमाग बोलतात, तिच्या कार्यात तिचे अनुकरण करतात (दीपिका: ते तिच्यानंतर आपापले कार्य करतात, किंवा अनुमोदन देतात)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्षुः</span>
+    <span class="word-iast">cakṣuḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: चक्षुः</div>
+  <p class="word-meaning lang-en">the eye</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पश्यत्</span>
+    <span class="word-iast">paśyat</span>
+  </div>
+  <div><span class="word-grammar">present participle (√dṛś), nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: पश्यत्</div>
+  <p class="word-meaning lang-en">seeing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहत असलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुपश्यन्ति</span>
+    <span class="word-iast">anupaśyanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural (anu-√dṛś)</span></div>
+  <div class="word-form">In this khaṇḍa: अनुपश्यन्ति</div>
+  <p class="word-meaning lang-en">they see after (it)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते तिच्या मागोमाग पाहतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रोत्रम्</span>
+    <span class="word-iast">śrotram</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: श्रोत्रं</div>
+  <p class="word-meaning lang-en">the ear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कान</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शृण्वत्</span>
+    <span class="word-iast">śṛṇvat</span>
+  </div>
+  <div><span class="word-grammar">present participle (√śru), nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: शृण्वत्</div>
+  <p class="word-meaning lang-en">hearing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकत असलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुशृण्वन्ति</span>
+    <span class="word-iast">anuśṛṇvanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural (anu-√śru)</span></div>
+  <div class="word-form">In this khaṇḍa: अनुशृण्वन्ति</div>
+  <p class="word-meaning lang-en">they hear after (it)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते तिच्या मागोमाग ऐकतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: मनो</div>
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्यायत्</span>
+    <span class="word-iast">dhyāyat</span>
+  </div>
+  <div><span class="word-grammar">present participle (√dhyā), nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: ध्यायत्</div>
+  <p class="word-meaning lang-en">thinking</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार करत असलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुध्यायन्ति</span>
+    <span class="word-iast">anudhyāyanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural (anu-√dhyā)</span></div>
+  <div class="word-form">In this khaṇḍa: अनुध्यायन्ति</div>
+  <p class="word-meaning lang-en">they think after (it)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते तिच्या मागोमाग विचार करतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणन्तम्</span>
+    <span class="word-iast">prāṇantam</span>
+  </div>
+  <div><span class="word-grammar">present participle (pra-√an), accusative singular masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्राणन्तं</div>
+  <p class="word-meaning lang-en">breathing forth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्वास घेत असलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुप्राणन्ति</span>
+    <span class="word-iast">anuprāṇanti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person plural (anu-pra-√an)</span></div>
+  <div class="word-form">In this khaṇḍa: अनुप्राणन्ति</div>
+  <p class="word-meaning lang-en">they breathe after (it)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते तिच्या मागोमाग श्वास घेतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  <div class="word-form">In this khaṇḍa: एवम्</div>
+  <p class="word-meaning lang-en">thus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, याप्रमाणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उ</span>
+    <span class="word-iast">u</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  <div class="word-form">In this khaṇḍa: उ</div>
+  <p class="word-meaning lang-en">indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: एतद्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्ति</span>
+    <span class="word-iast">asti</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person singular (√as)</span></div>
+  <div class="word-form">In this khaṇḍa: अस्ति</div>
+  <p class="word-meaning lang-en">there is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this khaṇḍa: तु</div>
+  <p class="word-meaning lang-en">but, nevertheless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परंतु, तरीही</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणानाम्</span>
+    <span class="word-iast">prāṇānām</span>
+  </div>
+  <div><span class="word-grammar">genitive plural masculine</span></div>
+  <div class="word-form">In this khaṇḍa: प्राणानां</div>
+  <p class="word-meaning lang-en">of / among the prāṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणांचे / प्राणांमध्ये</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निःश्रेयसम्</span>
+    <span class="word-iast">niḥśreyasam</span>
+  </div>
+  <div><span class="word-grammar">nominative singular neuter</span></div>
+  <div class="word-form">In this khaṇḍa: निःश्रेयसं</div>
+  <p class="word-meaning lang-en">pre-eminence, the highest excellence (Dīpikā: prāṇa&#x27;s excellence as upholder of the body, the seat of heaven and release)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेष्ठत्व, परम उत्कर्ष (दीपिका: शरीरधारक म्हणून प्राणाचा उत्कर्ष, स्वर्ग व मोक्ष यांचे आश्रयस्थान)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Indra now names what is to be known: &#x27;I am prāṇa, the conscious Self (prajñātman); meditate on me as life and as immortality.&#x27; Life and prāṇa are mutually identical — as long as prāṇa dwells in the body, so long is there life — and by prāṇa one wins immortality, by prajñā (the cognitive power) true conception; the meditator gains his full life-span here and imperishable immortality in heaven. Pratardana raises the objection that the prāṇas must be one, since no one can at the same instant speak a name, see a form, hear a sound and think a thought; the senses act one at a time, each following whichever faculty is at work, as subjects follow a king. Indra grants the fact but reserves prāṇa&#x27;s pre-eminence among them — the Dīpikā explains that the other powers act only in succession, like a needle piercing a hundred lotus petals, while prāṇa alone upholds the body.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इन्द्र आता ज्ञेय काय ते सांगतो: ‘मी प्राण आहे, चेतन आत्मा (प्रज्ञात्मा) आहे; माझी आयुष्य व अमृत म्हणून उपासना कर.’ आयुष्य व प्राण परस्पर अभिन्न आहेत — जोपर्यंत प्राण शरीरात राहतो तोपर्यंत जीवन असते — आणि प्राणाने अमरत्व मिळते, प्रज्ञेने (ज्ञानशक्तीने) सत्य संकल्प मिळतो; उपासकाला येथे पूर्ण आयुष्य व स्वर्गात अविनाशी अमरत्व प्राप्त होते. प्राण एकच असले पाहिजेत अशी प्रतर्दन आक्षेपात्मक शंका मांडतो, कारण एकाच क्षणी कोणीही नाव उच्चारू, रूप पाहू, शब्द ऐकू व विचार करू शकत नाही; इन्द्रिये एका वेळी एकेकच कार्य करतात, जे इन्द्रिय कार्य करत असते त्याच्या मागोमाग बाकीची जातात, जसे प्रजा राजाच्या मागोमाग जाते. इन्द्र ही वस्तुस्थिती मान्य करतो, परंतु त्यांमध्ये प्राणाचे श्रेष्ठत्व राखून ठेवतो — इतर शक्ती केवळ क्रमाने कार्य करतात, जसे सुई शंभर कमळपत्रे भेदते, तर प्राण एकटाच शरीर धारण करतो, असे दीपिका स्पष्ट करते.</p></div>
+
+
+<div class="recnote"><b>Textual note.</b> Müller&#x27;s translation includes the sentence &#x27;Immortality is prāṇa, prāṇa is immortality&#x27;, which follows his recension; it has no counterpart in the mūla printed here.</div>
+
+<div class="pagenav"><a href="verse-23.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Khaṇḍa 3.1</div></a><a class="next" href="verse-25.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Khaṇḍa 3.3</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kauṣītaki Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कौषीतकि उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaushitaki-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
